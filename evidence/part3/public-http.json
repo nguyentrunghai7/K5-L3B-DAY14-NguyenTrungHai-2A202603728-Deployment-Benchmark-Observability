@@ -1,0 +1,54 @@
+{
+  "url": "https://day14-production-agent-imou.onrender.com",
+  "checked_at_utc": "2026-11-26T16:19:49.745602+00:00",
+  "checks": [
+    {
+      "name": "health",
+      "method": "GET",
+      "path": "/health",
+      "status": 200,
+      "expected": 200,
+      "passed": true,
+      "body": {
+        "status": "ok",
+        "environment": "production"
+      }
+    },
+    {
+      "name": "ready",
+      "method": "GET",
+      "path": "/ready",
+      "status": 200,
+      "expected": 200,
+      "passed": true,
+      "body": {
+        "ready": true
+      }
+    },
+    {
+      "name": "ask_without_key",
+      "method": "POST",
+      "path": "/ask",
+      "status": 401,
+      "expected": 401,
+      "passed": true,
+      "body": {
+        "detail": "Invalid or missing API key"
+      }
+    },
+    {
+      "name": "ask_with_key",
+      "method": "POST",
+      "path": "/ask",
+      "status": 200,
+      "expected": 200,
+      "passed": true,
+      "body": {
+        "question": "Hello",
+        "answer": "Đây là câu trả lời từ AI agent (mock). Trong production, đây sẽ là response từ OpenAI/Anthropic.",
+        "cost_usd": 1.455e-05
+      }
+    }
+  ],
+  "authenticated_check_pending": false
+}

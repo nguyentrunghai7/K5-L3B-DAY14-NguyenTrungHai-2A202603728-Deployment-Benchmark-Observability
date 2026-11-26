@@ -4,9 +4,18 @@
 
 Đã hoàn thiện agent Part 6 và chạy bản đầy đủ `check_production_ready.py`: **PASS 12/12, 43/43 checks**. Output nguyên bản: [`evidence/part6/production-ready.txt`](evidence/part6/production-ready.txt).
 
-**URL public: chưa có.** Chưa tạo service trên Render hoặc kiểm chứng bốn mã HTTP trên cloud. Mục “Public URL ready” của script kiểm tra cấu hình deploy, không chứng minh đã deploy thành công.
+**URL public:** https://day14-production-agent-imou.onrender.com
 
-Các thay đổi hiện ở máy local, chưa commit/push theo yêu cầu người học review trước. Render cần truy cập commit chứa code mới trên GitHub. Việc deploy còn cần người học đăng nhập tài khoản Render và cho phép repo nếu chưa liên kết.
+Đã triển khai từ commit `929176d` trên main bằng Render Blueprint gồm agent và Redis. Kiểm tra public tại **26/11/2026 23:19:49 GMT+7** đạt đủ bốn trường hợp:
+
+| Phép thử | HTTP thực tế | Kết quả |
+|---|---:|---|
+| GET /health | 200 | PASS |
+| GET /ready | 200 | PASS |
+| POST /ask thiếu key | 401 | PASS |
+| POST /ask key đúng | 200 | PASS |
+
+Bằng chứng máy đọc được: [public-http.json](evidence/part3/public-http.json). Người học tự lấy key từ Render và chạy script trong Ubuntu; key không được gửi qua chat, lưu trong report hay commit vào Git.
 
 ## Cấu hình đã chuẩn bị
 
@@ -19,7 +28,7 @@ Các thay đổi hiện ở máy local, chưa commit/push theo yêu cầu ngư�
 
 Tham chiếu đã kiểm tra: [Blueprint reference](https://render.com/docs/blueprint-spec), [free tier](https://render.com/docs/free). Free Key Value không giữ dữ liệu qua restart của chính Redis; state vẫn dùng chung giữa agent workers và còn khi chỉ restart agent. Đây là giới hạn gói lab, không phải lưu trữ bền vững cho production thật.
 
-## Các bước còn lại trên Render
+## Quy trình đã thực hiện (để tái triển khai)
 
 1. Review thay đổi và AI log; commit/push code theo quyết định của người học.
 2. Đăng nhập Render → New → Blueprint → chọn repo bài làm → branch chứa commit mới. Chọn file `render.yaml` ở gốc.
@@ -41,21 +50,21 @@ curl -sS -o /dev/null -w '%{http_code}\n' -X POST "$BASE/ask" -H 'Content-Type: 
 curl -sS -o /dev/null -w '%{http_code}\n' -X POST "$BASE/ask" -H 'Content-Type: application/json' -H "X-API-Key: $AGENT_API_KEY" -d '{"question":"Hello"}'
 ```
 
-Kỳ vọng lần lượt **200, 200, 401, 200**; đây chưa phải kết quả đã chạy trên cloud. Gói free có thể cold start nên chờ service hoạt động trước khi chụp bằng chứng.
+Đã quan sát thực tế **200, 200, 401, 200**, khớp kỳ vọng. Gói free có thể cold start khi kiểm tra lại. Để lưu report mới bằng script: `python3 scripts/verify_public_deployment.py` sau khi export key; sau đó `unset AGENT_API_KEY`.
 
-Sau đó chạy trong `06-lab-complete/`:
+Lệnh bổ sung để tự kiểm lại cả local và URL (không phải bằng chứng đã chạy chế độ này):
 
 ```bash
 python check_production_ready.py --public-url "$BASE"
 ```
 
-## Ảnh còn thiếu của deployment
+## Ảnh bằng chứng deployment
 
-- `screenshots/dashboard.png`: Render dashboard, che thông tin nhạy cảm.
-- `screenshots/running.png`: service đã deploy và đang chạy.
-- `screenshots/test.png`: bốn mã HTTP thực tế, không có key.
+- [dashboard.png](screenshots/dashboard.png): ảnh người học cung cấp, Blueprint trên Render hoàn tất tạo Redis và web service.
+- [running.png](screenshots/running.png): ảnh trang /docs đang được phục vụ từ URL HTTPS cloud thật, chụp bằng Chrome headless riêng.
+- [test.png](screenshots/test.png): ảnh báo cáo kiểm tra, hiển thị kết quả HTTP thật từ JSON; đây là trang report được tạo từ evidence, không giả lập terminal hay dashboard Render. Bản HTML: [public-test-report.html](evidence/part3/public-test-report.html).
 
-Không dùng ảnh stack local hoặc Grafana để thay cho bằng chứng cloud.
+Đường dẫn gốc / trả 404 vì ứng dụng không khai báo trang chủ; đây không phải lỗi deploy. Dùng /health, /ready, /docs và POST /ask theo hợp đồng.
 
 ## Giới hạn của implementation lab
 

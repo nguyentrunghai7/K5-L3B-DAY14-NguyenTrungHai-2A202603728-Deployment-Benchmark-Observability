@@ -56,7 +56,15 @@ def main():
     subprocess.run(["git", "diff", "--exit-code", "--", "06-lab-complete/check_production_ready.py",
         "06-lab-complete/benchmark-observability/develop/eval/golden_dataset.jsonl"], cwd=ROOT, check=True)
     checks.append("Protected grader and golden dataset unchanged")
-    result = {"local_checks_passed": checks, "part3_public_deployment": "PENDING: reviewed code must reach GitHub and Render account access is required",
+    public_path = ROOT / "evidence/part3/public-http.json"
+    public = json.loads(public_path.read_text(encoding="utf-8")) if public_path.exists() else {}
+    observed = {c["name"]: c["status"] for c in public.get("checks", [])}
+    required = {"health": 200, "ready": 200, "ask_without_key": 401, "ask_with_key": 200}
+    cloud_ok = all(observed.get(name) == status for name, status in required.items())
+    result = {"local_checks_passed": checks,
+        "public_url": public.get("url"),
+        "part3_public_deployment": "PASS: all four public HTTP checks matched" if cloud_ok else "PENDING: authenticated HTTP 200 has not been verified",
+        "public_http_checks": observed,
         "cloud_screenshots_missing": [f"screenshots/{name}.png" for name in ("dashboard", "running", "test") if not (ROOT / f"screenshots/{name}.png").exists()]}
     (ROOT / "evidence/submission-audit.json").write_text(json.dumps(result, ensure_ascii=False, indent=2), encoding="utf-8")
     print(json.dumps(result, ensure_ascii=False, indent=2))

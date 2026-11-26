@@ -9,10 +9,13 @@
     "Part 6 full checker PASS 12/12; Render schema valid",
     "Protected grader and golden dataset unchanged"
   ],
-  "part3_public_deployment": "PENDING: reviewed code must reach GitHub and Render account access is required",
-  "cloud_screenshots_missing": [
-    "screenshots/dashboard.png",
-    "screenshots/running.png",
-    "screenshots/test.png"
-  ]
+  "public_url": "https://day14-production-agent-imou.onrender.com",
+  "part3_public_deployment": "PASS: all four public HTTP checks matched",
+  "public_http_checks": {
+    "health": 200,
+    "ready": 200,
+    "ask_without_key": 401,
+    "ask_with_key": 200
+  },
+  "cloud_screenshots_missing": []
 }

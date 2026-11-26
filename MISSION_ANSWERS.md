@@ -1,6 +1,6 @@
 # Mission Answers — Day 14
 
-Phạm vi đã thực hiện: Part 1, 2, 4, 5; Part 6 đã PASS 12/12. Part 7 có các bài đo local và observability theo BENCHMARK_REPORT.md. Part 3 đã chuẩn bị cấu hình Render và phân tích, còn chờ deploy URL public; không khẳng định toàn bộ lab đã hoàn thành.
+Đã thực hiện Part 1–7: Part 6 PASS 12/12; Part 3 deploy Render với bốn phép thử public 200/200/401/200; Part 7 có đủ báo cáo, JSON, CSV và ảnh observability. Bài làm chờ người học nộp link repo trên LMS.
 
 Môi trường: Ubuntu trong WSL2 trên Windows, Python 3.14.4 trong `~/.venvs/day14`, `os.name=posix`. Image Docker của các ví dụ dùng Python 3.11. Ngày chạy: 26/11/2026 (GMT+7). Bằng chứng chạy thực tế nằm trong [`evidence/parts-1-2-4-5/`](evidence/parts-1-2-4-5/).
 
@@ -114,7 +114,7 @@ docker compose -p k5-day14-docker down
 
 Chọn Render làm nền tảng chính. Cấu hình sẵn ở `render.yaml` gốc repo và `06-lab-complete/render.yaml`: Docker web service lấy code trong `06-lab-complete`, healthCheckPath /health, AGENT_API_KEY được generateValue, REDIS_URL lấy connectionString từ service Key Value cùng Blueprint. Trạng thái và checklist triển khai ở [DEPLOYMENT.md](DEPLOYMENT.md).
 
-**URL public chưa có**: code chưa commit/push theo yêu cầu review trước của người học; chưa có quyền truy cập tài khoản Render trong môi trường tự động. Không dùng PASS của tiêu chí config để thay cho bằng chứng cloud chạy thật. Sau deploy phải bổ sung 4 kết quả 200/200/401/200 và 3 ảnh cloud.
+**URL public:** https://day14-production-agent-imou.onrender.com — deploy từ commit `929176d`, kiểm tra tại 26/11/2026 23:19:49 GMT+7: `/health` 200, `/ready` 200, `/ask` thiếu key 401, `/ask` key đúng 200. Bằng chứng: `evidence/part3/public-http.json` và `screenshots/dashboard.png`, `running.png`, `test.png`. Key được người học nhập riêng trong Ubuntu và unset sau phép thử.
 
 | Nội dung | railway.toml | render.yaml |
 |---|---|---|
@@ -258,7 +258,7 @@ Lần thử failover đầu bị client timeout do Nginx chờ kết nối tới
 - /health độc lập Redis; /ready trả 503 nếu Redis không ping được. Lỗi Redis khi ask trả 503, không lộ stack trace.
 - Log là JSON hợp lệ; Uvicorn quản lý SIGTERM, lifespan đóng pool Redis khi shutdown.
 - Docker multi-stage/slim/non-root/HEALTHCHECK, CMD exec uvicorn đọc PORT, hai worker. Image được script đo dưới 500 MB.
-- Tiêu chí Public URL ready xác minh config, không chứng minh đã có URL public. Phần deploy thật còn chờ như Part 3.
+- Tiêu chí Public URL ready xác minh config, không chứng minh đã có URL public. Phần deploy thật đã kiểm chứng riêng bằng bốn phép thử public trong Part 3.
 
 ### Output script chấm Part 6
 
@@ -299,3 +299,9 @@ Xem [BENCHMARK_REPORT.md](BENCHMARK_REPORT.md), reports/, benchmark-results/, sc
 - Các JSON, CSV, log và ảnh observability được thu từ hệ thống thật. AI không tự tạo URL public hay ảnh cloud để thay phần chưa deploy.
 - Môi trường điều khiển UI tích hợp bị lỗi khởi tạo; ảnh dashboard local được chụp bằng Chrome headless riêng qua Playwright, không dùng profile đăng nhập người học.
 - Người học cần review code, số đo, ảnh và giải thích lại; chưa ghi nhận đã tự sửa/tự kiểm tra phần tự động mới. Không commit/push hoặc tạo tài nguyên cloud từ tài khoản khi chưa có quyền truy cập phù hợp.
+
+### AI log cuối — hoàn thiện deployment và bài nộp
+
+- Người học đã trực tiếp đăng nhập Render, tạo Blueprint thành công, lấy AGENT_API_KEY và chạy script kiểm tra cloud trong Ubuntu; output 200/200/401/200 đều PASS, sau đó unset key. AI không nhận hoặc lưu key.
+- Người học yêu cầu hoàn thiện báo cáo và push main. AI đối chiếu JSON thực, lưu ảnh Blueprint người học cung cấp, chụp trang API Docs cloud và ảnh report HTTP được tạo từ JSON. Ảnh report được ghi rõ nguồn, không trình bày như ảnh terminal.
+- AI cập nhật báo cáo, audit đủ artifacts và thực hiện commit/push theo ủy quyền. Người học vẫn cần hiểu và giải thích được code/số đo khi được hỏi; việc nộp LMS do người học thực hiện.

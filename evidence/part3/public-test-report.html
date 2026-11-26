@@ -1,0 +1,58 @@
+<!doctype html><meta charset="utf-8"><title>Public API verification</title>
+<style>body{font:20px system-ui;max-width:1200px;margin:70px auto;color:#182536;background:#f5f7fb}
+table{border-collapse:collapse;background:white;width:100%;margin:32px 0}td,th{padding:18px;border:1px solid #ccd5df;text-align:left}
+pre{background:white;padding:24px;font-size:15px;white-space:pre-wrap;border:1px solid #ccd5df}h1{font-size:36px}</style>
+<h1>Day 14 — Public API verification</h1><p>Measured HTTP results from evidence/part3/public-http.json</p><p>Target: https://day14-production-agent-imou.onrender.com</p><p>Checked (UTC): 2026-11-26T16:19:49.745602+00:00</p><table><tr><th>Check</th><th>Request</th><th>Actual HTTP</th><th>Result</th></tr><tr><td>health</td><td>GET /health</td><td>200</td><td>PASS</td></tr><tr><td>ready</td><td>GET /ready</td><td>200</td><td>PASS</td></tr><tr><td>ask_without_key</td><td>POST /ask</td><td>401</td><td>PASS</td></tr><tr><td>ask_with_key</td><td>POST /ask</td><td>200</td><td>PASS</td></tr></table><p>Credentials are not included in this report. This is a verification report, not a Render dashboard or terminal screenshot.</p><pre>{
+  &quot;url&quot;: &quot;https://day14-production-agent-imou.onrender.com&quot;,
+  &quot;checked_at_utc&quot;: &quot;2026-11-26T16:19:49.745602+00:00&quot;,
+  &quot;checks&quot;: [
+    {
+      &quot;name&quot;: &quot;health&quot;,
+      &quot;method&quot;: &quot;GET&quot;,
+      &quot;path&quot;: &quot;/health&quot;,
+      &quot;status&quot;: 200,
+      &quot;expected&quot;: 200,
+      &quot;passed&quot;: true,
+      &quot;body&quot;: {
+        &quot;status&quot;: &quot;ok&quot;,
+        &quot;environment&quot;: &quot;production&quot;
+      }
+    },
+    {
+      &quot;name&quot;: &quot;ready&quot;,
+      &quot;method&quot;: &quot;GET&quot;,
+      &quot;path&quot;: &quot;/ready&quot;,
+      &quot;status&quot;: 200,
+      &quot;expected&quot;: 200,
+      &quot;passed&quot;: true,
+      &quot;body&quot;: {
+        &quot;ready&quot;: true
+      }
+    },
+    {
+      &quot;name&quot;: &quot;ask_without_key&quot;,
+      &quot;method&quot;: &quot;POST&quot;,
+      &quot;path&quot;: &quot;/ask&quot;,
+      &quot;status&quot;: 401,
+      &quot;expected&quot;: 401,
+      &quot;passed&quot;: true,
+      &quot;body&quot;: {
+        &quot;detail&quot;: &quot;Invalid or missing API key&quot;
+      }
+    },
+    {
+      &quot;name&quot;: &quot;ask_with_key&quot;,
+      &quot;method&quot;: &quot;POST&quot;,
+      &quot;path&quot;: &quot;/ask&quot;,
+      &quot;status&quot;: 200,
+      &quot;expected&quot;: 200,
+      &quot;passed&quot;: true,
+      &quot;body&quot;: {
+        &quot;question&quot;: &quot;Hello&quot;,
+        &quot;answer&quot;: &quot;Đây là câu trả lời từ AI agent (mock). Trong production, đây sẽ là response từ OpenAI/Anthropic.&quot;,
+        &quot;cost_usd&quot;: 1.455e-05
+      }
+    }
+  ],
+  &quot;authenticated_check_pending&quot;: false
+}</pre>

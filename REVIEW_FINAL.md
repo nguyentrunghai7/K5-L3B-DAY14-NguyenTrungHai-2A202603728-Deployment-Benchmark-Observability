@@ -7,9 +7,9 @@
 | 1, 2, 4, 5 | Đã chạy và trả lời | MISSION_ANSWERS.md, evidence/parts-1-2-4-5/ |
 | 6 | Code và kiểm tra đầy đủ PASS 12/12, 43/43 checks | evidence/part6/production-ready.txt |
 | 7 | Load test/eval/Locust/metrics/traces/alerts và 4 ảnh đã thu thật | BENCHMARK_REPORT.md, reports/, benchmark-results/, screenshots/ |
-| 3 | Đã chuẩn bị config Render + Redis, so sánh nền tảng và Cloud Run; chưa deploy URL public | DEPLOYMENT.md, render.yaml |
+| 3 | Đã deploy Render, đủ 4 phép thử 200/200/401/200 và 3 ảnh cloud | DEPLOYMENT.md, evidence/part3/public-http.json |
 
-Chưa commit hoặc push. Do người học yêu cầu kiểm tra trước khi push main, bước đưa code lên GitHub để Render deploy vẫn chờ người học quyết định. Chưa có phiên Render/API key được cung cấp cho agent; không gửi secret qua chat.
+Đã deploy commit `929176d`; người học đã chạy đủ bốn phép thử public. Báo cáo và bằng chứng cloud được cập nhật ở đợt commit cuối theo yêu cầu push main. API key không gửi qua chat và không lưu trong report.
 
 ## Các thay đổi chính để đọc
 
@@ -44,8 +44,8 @@ git status --short
 
 Script observability tạo tải và áp dụng fault cho project `k5-day14-observability`; chỉ dùng với stack lab riêng. Sau khi tái chạy cần cập nhật các bảng từ evidence mới bằng build_benchmark_report.py; các bảng/ảnh không phải số liệu cố định cho mọi máy.
 
-## Bước cloud còn lại
+## Hoàn tất và nộp bài
 
 Baseline eval trước sửa KB đã được giữ lại; script từ chối ghi đè các baseline đó. Chạy lại baseline với KB hiện tại sẽ cho một thí nghiệm khác. Repo đã đặt `core.autocrlf=true` ở cấu hình Git local để Windows và WSL cùng xử lý checkout CRLF, tránh hiển thị nhầm toàn bộ file gốc là thay đổi.
 
-Review → commit/push theo quyết định người học → đăng nhập Render → tạo Blueprint từ render.yaml → đợi web/Redis ready → kiểm bốn mã HTTP → thêm URL thật và 3 ảnh cloud. Làm theo DEPLOYMENT.md. Chỉ sau đó mới có đủ bằng chứng Part 3 và phần deployment công khai của Part 6 để nộp toàn bộ lab.
+Đã hoàn tất deployment và bằng chứng. Người học kiểm tra repo Public mở được, đọc AI log và nộp link repo trên LMS trước deadline. Giữ service cloud hoạt động đến khi được chấm. Có thể dùng check_submission.py để audit lại các file và kết quả đã lưu; script không cần key và không tự chạy lại load test.
