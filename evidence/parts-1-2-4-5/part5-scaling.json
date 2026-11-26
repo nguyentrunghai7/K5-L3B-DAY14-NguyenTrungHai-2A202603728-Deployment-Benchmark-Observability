@@ -1,0 +1,494 @@
+{
+  "responses": [
+    {
+      "status": 200,
+      "headers": {
+        "Server": "nginx/1.31.10",
+        "Date": "Thu, 26 Nov 2026 09:49:12 GMT",
+        "Content-Type": "application/json",
+        "Content-Length": "235",
+        "Connection": "close",
+        "X-Served-By": "172.18.0.4:8000"
+      },
+      "body": {
+        "session_id": "1490f3a2-7f09-45a1-8076-ef057cb72706",
+        "question": "Request 1",
+        "answer": "Tôi là AI agent được deploy lên cloud. Câu hỏi của bạn đã được nhận.",
+        "turn": 2,
+        "served_by": "instance-ecb368",
+        "storage": "redis"
+      }
+    },
+    {
+      "status": 200,
+      "headers": {
+        "Server": "nginx/1.31.10",
+        "Date": "Thu, 26 Nov 2026 09:49:12 GMT",
+        "Content-Type": "application/json",
+        "Content-Length": "235",
+        "Connection": "close",
+        "X-Served-By": "172.18.0.5:8000"
+      },
+      "body": {
+        "session_id": "1490f3a2-7f09-45a1-8076-ef057cb72706",
+        "question": "Request 2",
+        "answer": "Tôi là AI agent được deploy lên cloud. Câu hỏi của bạn đã được nhận.",
+        "turn": 3,
+        "served_by": "instance-04109a",
+        "storage": "redis"
+      }
+    },
+    {
+      "status": 200,
+      "headers": {
+        "Server": "nginx/1.31.10",
+        "Date": "Thu, 26 Nov 2026 09:49:12 GMT",
+        "Content-Type": "application/json",
+        "Content-Length": "258",
+        "Connection": "close",
+        "X-Served-By": "172.18.0.3:8000"
+      },
+      "body": {
+        "session_id": "1490f3a2-7f09-45a1-8076-ef057cb72706",
+        "question": "Request 3",
+        "answer": "Đây là câu trả lời từ AI agent (mock). Trong production, đây sẽ là response từ OpenAI/Anthropic.",
+        "turn": 4,
+        "served_by": "instance-3d0c81",
+        "storage": "redis"
+      }
+    },
+    {
+      "status": 200,
+      "headers": {
+        "Server": "nginx/1.31.10",
+        "Date": "Thu, 26 Nov 2026 09:49:12 GMT",
+        "Content-Type": "application/json",
+        "Content-Length": "227",
+        "Connection": "close",
+        "X-Served-By": "172.18.0.4:8000"
+      },
+      "body": {
+        "session_id": "1490f3a2-7f09-45a1-8076-ef057cb72706",
+        "question": "Request 4",
+        "answer": "Agent đang hoạt động tốt! (mock response) Hỏi thêm câu hỏi đi nhé.",
+        "turn": 5,
+        "served_by": "instance-ecb368",
+        "storage": "redis"
+      }
+    },
+    {
+      "status": 200,
+      "headers": {
+        "Server": "nginx/1.31.10",
+        "Date": "Thu, 26 Nov 2026 09:49:13 GMT",
+        "Content-Type": "application/json",
+        "Content-Length": "227",
+        "Connection": "close",
+        "X-Served-By": "172.18.0.5:8000"
+      },
+      "body": {
+        "session_id": "1490f3a2-7f09-45a1-8076-ef057cb72706",
+        "question": "Request 5",
+        "answer": "Agent đang hoạt động tốt! (mock response) Hỏi thêm câu hỏi đi nhé.",
+        "turn": 6,
+        "served_by": "instance-04109a",
+        "storage": "redis"
+      }
+    },
+    {
+      "status": 200,
+      "headers": {
+        "Server": "nginx/1.31.10",
+        "Date": "Thu, 26 Nov 2026 09:49:13 GMT",
+        "Content-Type": "application/json",
+        "Content-Length": "227",
+        "Connection": "close",
+        "X-Served-By": "172.18.0.3:8000"
+      },
+      "body": {
+        "session_id": "1490f3a2-7f09-45a1-8076-ef057cb72706",
+        "question": "Request 6",
+        "answer": "Agent đang hoạt động tốt! (mock response) Hỏi thêm câu hỏi đi nhé.",
+        "turn": 7,
+        "served_by": "instance-3d0c81",
+        "storage": "redis"
+      }
+    },
+    {
+      "status": 200,
+      "headers": {
+        "Server": "nginx/1.31.10",
+        "Date": "Thu, 26 Nov 2026 09:49:13 GMT",
+        "Content-Type": "application/json",
+        "Content-Length": "235",
+        "Connection": "close",
+        "X-Served-By": "172.18.0.4:8000"
+      },
+      "body": {
+        "session_id": "1490f3a2-7f09-45a1-8076-ef057cb72706",
+        "question": "Request 7",
+        "answer": "Tôi là AI agent được deploy lên cloud. Câu hỏi của bạn đã được nhận.",
+        "turn": 8,
+        "served_by": "instance-ecb368",
+        "storage": "redis"
+      }
+    },
+    {
+      "status": 200,
+      "headers": {
+        "Server": "nginx/1.31.10",
+        "Date": "Thu, 26 Nov 2026 09:49:13 GMT",
+        "Content-Type": "application/json",
+        "Content-Length": "258",
+        "Connection": "close",
+        "X-Served-By": "172.18.0.5:8000"
+      },
+      "body": {
+        "session_id": "1490f3a2-7f09-45a1-8076-ef057cb72706",
+        "question": "Request 8",
+        "answer": "Đây là câu trả lời từ AI agent (mock). Trong production, đây sẽ là response từ OpenAI/Anthropic.",
+        "turn": 9,
+        "served_by": "instance-04109a",
+        "storage": "redis"
+      }
+    },
+    {
+      "status": 200,
+      "headers": {
+        "Server": "nginx/1.31.10",
+        "Date": "Thu, 26 Nov 2026 09:49:13 GMT",
+        "Content-Type": "application/json",
+        "Content-Length": "236",
+        "Connection": "close",
+        "X-Served-By": "172.18.0.3:8000"
+      },
+      "body": {
+        "session_id": "1490f3a2-7f09-45a1-8076-ef057cb72706",
+        "question": "Request 9",
+        "answer": "Tôi là AI agent được deploy lên cloud. Câu hỏi của bạn đã được nhận.",
+        "turn": 10,
+        "served_by": "instance-3d0c81",
+        "storage": "redis"
+      }
+    },
+    {
+      "status": 200,
+      "headers": {
+        "Server": "nginx/1.31.10",
+        "Date": "Thu, 26 Nov 2026 09:49:13 GMT",
+        "Content-Type": "application/json",
+        "Content-Length": "237",
+        "Connection": "close",
+        "X-Served-By": "172.18.0.4:8000"
+      },
+      "body": {
+        "session_id": "1490f3a2-7f09-45a1-8076-ef057cb72706",
+        "question": "Request 10",
+        "answer": "Tôi là AI agent được deploy lên cloud. Câu hỏi của bạn đã được nhận.",
+        "turn": 11,
+        "served_by": "instance-ecb368",
+        "storage": "redis"
+      }
+    }
+  ],
+  "instances": [
+    "instance-04109a",
+    "instance-3d0c81",
+    "instance-ecb368"
+  ],
+  "history": {
+    "status": 200,
+    "headers": {
+      "Server": "nginx/1.31.10",
+      "Date": "Thu, 26 Nov 2026 09:49:13 GMT",
+      "Content-Type": "application/json",
+      "Content-Length": "2660",
+      "Connection": "close",
+      "X-Served-By": "172.18.0.5:8000"
+    },
+    "body": {
+      "session_id": "1490f3a2-7f09-45a1-8076-ef057cb72706",
+      "messages": [
+        {
+          "role": "user",
+          "content": "Request 1",
+          "timestamp": "2026-11-26T09:49:12.321814+00:00"
+        },
+        {
+          "role": "assistant",
+          "content": "Tôi là AI agent được deploy lên cloud. Câu hỏi của bạn đã được nhận.",
+          "timestamp": "2026-11-26T09:49:12.458912+00:00"
+        },
+        {
+          "role": "user",
+          "content": "Request 2",
+          "timestamp": "2026-11-26T09:49:12.463846+00:00"
+        },
+        {
+          "role": "assistant",
+          "content": "Tôi là AI agent được deploy lên cloud. Câu hỏi của bạn đã được nhận.",
+          "timestamp": "2026-11-26T09:49:12.608524+00:00"
+        },
+        {
+          "role": "user",
+          "content": "Request 3",
+          "timestamp": "2026-11-26T09:49:12.613575+00:00"
+        },
+        {
+          "role": "assistant",
+          "content": "Đây là câu trả lời từ AI agent (mock). Trong production, đây sẽ là response từ OpenAI/Anthropic.",
+          "timestamp": "2026-11-26T09:49:12.738269+00:00"
+        },
+        {
+          "role": "user",
+          "content": "Request 4",
+          "timestamp": "2026-11-26T09:49:12.742962+00:00"
+        },
+        {
+          "role": "assistant",
+          "content": "Agent đang hoạt động tốt! (mock response) Hỏi thêm câu hỏi đi nhé.",
+          "timestamp": "2026-11-26T09:49:12.892109+00:00"
+        },
+        {
+          "role": "user",
+          "content": "Request 5",
+          "timestamp": "2026-11-26T09:49:12.896625+00:00"
+        },
+        {
+          "role": "assistant",
+          "content": "Agent đang hoạt động tốt! (mock response) Hỏi thêm câu hỏi đi nhé.",
+          "timestamp": "2026-11-26T09:49:13.013590+00:00"
+        },
+        {
+          "role": "user",
+          "content": "Request 6",
+          "timestamp": "2026-11-26T09:49:13.018211+00:00"
+        },
+        {
+          "role": "assistant",
+          "content": "Agent đang hoạt động tốt! (mock response) Hỏi thêm câu hỏi đi nhé.",
+          "timestamp": "2026-11-26T09:49:13.127250+00:00"
+        },
+        {
+          "role": "user",
+          "content": "Request 7",
+          "timestamp": "2026-11-26T09:49:13.132085+00:00"
+        },
+        {
+          "role": "assistant",
+          "content": "Tôi là AI agent được deploy lên cloud. Câu hỏi của bạn đã được nhận.",
+          "timestamp": "2026-11-26T09:49:13.275753+00:00"
+        },
+        {
+          "role": "user",
+          "content": "Request 8",
+          "timestamp": "2026-11-26T09:49:13.279618+00:00"
+        },
+        {
+          "role": "assistant",
+          "content": "Đây là câu trả lời từ AI agent (mock). Trong production, đây sẽ là response từ OpenAI/Anthropic.",
+          "timestamp": "2026-11-26T09:49:13.382043+00:00"
+        },
+        {
+          "role": "user",
+          "content": "Request 9",
+          "timestamp": "2026-11-26T09:49:13.385826+00:00"
+        },
+        {
+          "role": "assistant",
+          "content": "Tôi là AI agent được deploy lên cloud. Câu hỏi của bạn đã được nhận.",
+          "timestamp": "2026-11-26T09:49:13.552609+00:00"
+        },
+        {
+          "role": "user",
+          "content": "Request 10",
+          "timestamp": "2026-11-26T09:49:13.557686+00:00"
+        },
+        {
+          "role": "assistant",
+          "content": "Tôi là AI agent được deploy lên cloud. Câu hỏi của bạn đã được nhận.",
+          "timestamp": "2026-11-26T09:49:13.707668+00:00"
+        }
+      ],
+      "count": 20
+    }
+  },
+  "stopped_container": "966ec0567228c12f78da9e635bc2de4ceb72ad4f11a2e85426e0d21d2ca87fec",
+  "after_stop": [
+    {
+      "status": 200,
+      "headers": {
+        "Server": "nginx/1.31.10",
+        "Date": "Thu, 26 Nov 2026 09:49:16 GMT",
+        "Content-Type": "application/json",
+        "Content-Length": "263",
+        "Connection": "close",
+        "X-Served-By": "172.18.0.3:8000, 172.18.0.4:8000"
+      },
+      "body": {
+        "session_id": "1490f3a2-7f09-45a1-8076-ef057cb72706",
+        "question": "Continue after stopping one instance",
+        "answer": "Tôi là AI agent được deploy lên cloud. Câu hỏi của bạn đã được nhận.",
+        "turn": 11,
+        "served_by": "instance-ecb368",
+        "storage": "redis"
+      }
+    },
+    {
+      "status": 200,
+      "headers": {
+        "Server": "nginx/1.31.10",
+        "Date": "Thu, 26 Nov 2026 09:49:16 GMT",
+        "Content-Type": "application/json",
+        "Content-Length": "255",
+        "Connection": "close",
+        "X-Served-By": "172.18.0.5:8000"
+      },
+      "body": {
+        "session_id": "1490f3a2-7f09-45a1-8076-ef057cb72706",
+        "question": "Continue after stopping one instance",
+        "answer": "Agent đang hoạt động tốt! (mock response) Hỏi thêm câu hỏi đi nhé.",
+        "turn": 11,
+        "served_by": "instance-04109a",
+        "storage": "redis"
+      }
+    },
+    {
+      "status": 200,
+      "headers": {
+        "Server": "nginx/1.31.10",
+        "Date": "Thu, 26 Nov 2026 09:49:17 GMT",
+        "Content-Type": "application/json",
+        "Content-Length": "263",
+        "Connection": "close",
+        "X-Served-By": "172.18.0.4:8000"
+      },
+      "body": {
+        "session_id": "1490f3a2-7f09-45a1-8076-ef057cb72706",
+        "question": "Continue after stopping one instance",
+        "answer": "Tôi là AI agent được deploy lên cloud. Câu hỏi của bạn đã được nhận.",
+        "turn": 11,
+        "served_by": "instance-ecb368",
+        "storage": "redis"
+      }
+    }
+  ],
+  "history_after_stop": {
+    "status": 200,
+    "headers": {
+      "Server": "nginx/1.31.10",
+      "Date": "Thu, 26 Nov 2026 09:49:17 GMT",
+      "Content-Type": "application/json",
+      "Content-Length": "2710",
+      "Connection": "close",
+      "X-Served-By": "172.18.0.5:8000"
+    },
+    "body": {
+      "session_id": "1490f3a2-7f09-45a1-8076-ef057cb72706",
+      "messages": [
+        {
+          "role": "user",
+          "content": "Request 4",
+          "timestamp": "2026-11-26T09:49:12.742962+00:00"
+        },
+        {
+          "role": "assistant",
+          "content": "Agent đang hoạt động tốt! (mock response) Hỏi thêm câu hỏi đi nhé.",
+          "timestamp": "2026-11-26T09:49:12.892109+00:00"
+        },
+        {
+          "role": "user",
+          "content": "Request 5",
+          "timestamp": "2026-11-26T09:49:12.896625+00:00"
+        },
+        {
+          "role": "assistant",
+          "content": "Agent đang hoạt động tốt! (mock response) Hỏi thêm câu hỏi đi nhé.",
+          "timestamp": "2026-11-26T09:49:13.013590+00:00"
+        },
+        {
+          "role": "user",
+          "content": "Request 6",
+          "timestamp": "2026-11-26T09:49:13.018211+00:00"
+        },
+        {
+          "role": "assistant",
+          "content": "Agent đang hoạt động tốt! (mock response) Hỏi thêm câu hỏi đi nhé.",
+          "timestamp": "2026-11-26T09:49:13.127250+00:00"
+        },
+        {
+          "role": "user",
+          "content": "Request 7",
+          "timestamp": "2026-11-26T09:49:13.132085+00:00"
+        },
+        {
+          "role": "assistant",
+          "content": "Tôi là AI agent được deploy lên cloud. Câu hỏi của bạn đã được nhận.",
+          "timestamp": "2026-11-26T09:49:13.275753+00:00"
+        },
+        {
+          "role": "user",
+          "content": "Request 8",
+          "timestamp": "2026-11-26T09:49:13.279618+00:00"
+        },
+        {
+          "role": "assistant",
+          "content": "Đây là câu trả lời từ AI agent (mock). Trong production, đây sẽ là response từ OpenAI/Anthropic.",
+          "timestamp": "2026-11-26T09:49:13.382043+00:00"
+        },
+        {
+          "role": "user",
+          "content": "Request 9",
+          "timestamp": "2026-11-26T09:49:13.385826+00:00"
+        },
+        {
+          "role": "assistant",
+          "content": "Tôi là AI agent được deploy lên cloud. Câu hỏi của bạn đã được nhận.",
+          "timestamp": "2026-11-26T09:49:13.552609+00:00"
+        },
+        {
+          "role": "user",
+          "content": "Request 10",
+          "timestamp": "2026-11-26T09:49:13.557686+00:00"
+        },
+        {
+          "role": "assistant",
+          "content": "Tôi là AI agent được deploy lên cloud. Câu hỏi của bạn đã được nhận.",
+          "timestamp": "2026-11-26T09:49:13.707668+00:00"
+        },
+        {
+          "role": "user",
+          "content": "Continue after stopping one instance",
+          "timestamp": "2026-11-26T09:49:16.710621+00:00"
+        },
+        {
+          "role": "assistant",
+          "content": "Tôi là AI agent được deploy lên cloud. Câu hỏi của bạn đã được nhận.",
+          "timestamp": "2026-11-26T09:49:16.814442+00:00"
+        },
+        {
+          "role": "user",
+          "content": "Continue after stopping one instance",
+          "timestamp": "2026-11-26T09:49:16.818875+00:00"
+        },
+        {
+          "role": "assistant",
+          "content": "Agent đang hoạt động tốt! (mock response) Hỏi thêm câu hỏi đi nhé.",
+          "timestamp": "2026-11-26T09:49:16.925772+00:00"
+        },
+        {
+          "role": "user",
+          "content": "Continue after stopping one instance",
+          "timestamp": "2026-11-26T09:49:16.931718+00:00"
+        },
+        {
+          "role": "assistant",
+          "content": "Tôi là AI agent được deploy lên cloud. Câu hỏi của bạn đã được nhận.",
+          "timestamp": "2026-11-26T09:49:17.052690+00:00"
+        }
+      ],
+      "count": 20
+    }
+  },
+  "compose_ps_after_stop": "NAME                       IMAGE                    COMMAND                  SERVICE   CREATED         STATUS                   PORTS\nk5-day14-scaling-agent-2   k5-day14-scaling-agent   \"python -m uvicorn a…\"   agent     3 minutes ago   Up 3 minutes (healthy)   8000/tcp\nk5-day14-scaling-agent-3   k5-day14-scaling-agent   \"python -m uvicorn a…\"   agent     3 minutes ago   Up 3 minutes (healthy)   8000/tcp\nk5-day14-scaling-nginx-1   nginx:alpine             \"/docker-entrypoint.…\"   nginx     3 minutes ago   Up 3 minutes             0.0.0.0:8080->80/tcp, [::]:8080->80/tcp\nk5-day14-scaling-redis-1   redis:7-alpine           \"docker-entrypoint.s…\"   redis     3 minutes ago   Up 3 minutes (healthy)   6379/tcp\n"
+}

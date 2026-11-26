@@ -1,0 +1,39 @@
+{
+  "services": "time=\"2026-11-26T16:49:11+07:00\" level=warning msg=\"/mnt/d/AITC/AFT_LAB/LAB14/02-docker/production/docker-compose.yml: the attribute `version` is obsolete, it will be ignored, please remove it to avoid potential confusion\"\nqdrant\nredis\nagent\nnginx\n",
+  "health": {
+    "status": 200,
+    "headers": {
+      "Server": "nginx",
+      "Date": "Thu, 26 Nov 2026 09:49:11 GMT",
+      "Content-Type": "application/json",
+      "Content-Length": "97",
+      "Connection": "close",
+      "X-Frame-Options": "DENY",
+      "X-Content-Type-Options": "nosniff",
+      "X-XSS-Protection": "1; mode=block"
+    },
+    "body": {
+      "status": "ok",
+      "uptime_seconds": 113.6,
+      "version": "2.0.0",
+      "timestamp": "2026-11-26T09:49:11.100471"
+    }
+  },
+  "ask": {
+    "status": 200,
+    "headers": {
+      "Server": "nginx",
+      "Date": "Thu, 26 Nov 2026 09:49:11 GMT",
+      "Content-Type": "application/json",
+      "Content-Length": "126",
+      "Connection": "close",
+      "X-Frame-Options": "DENY",
+      "X-Content-Type-Options": "nosniff",
+      "X-XSS-Protection": "1; mode=block"
+    },
+    "body": {
+      "answer": "Đây là câu trả lời từ AI agent (mock). Trong production, đây sẽ là response từ OpenAI/Anthropic."
+    }
+  },
+  "compose_ps": "NAME                       IMAGE                   COMMAND                  SERVICE   CREATED         STATUS                        PORTS\nk5-day14-docker-agent-1    k5-day14-docker-agent   \"uvicorn main:app --…\"   agent     2 minutes ago   Up About a minute (healthy)   8000/tcp\nk5-day14-docker-nginx-1    nginx:alpine            \"/docker-entrypoint.…\"   nginx     2 minutes ago   Up About a minute             0.0.0.0:80->80/tcp, [::]:80->80/tcp, 0.0.0.0:443->443/tcp, [::]:443->443/tcp\nk5-day14-docker-qdrant-1   qdrant/qdrant:v1.9.0    \"./entrypoint.sh\"        qdrant    2 minutes ago   Up 2 minutes (healthy)        6333-6334/tcp\nk5-day14-docker-redis-1    redis:7-alpine          \"docker-entrypoint.s…\"   redis     2 minutes ago   Up 2 minutes (healthy)        6379/tcp\n"
+}

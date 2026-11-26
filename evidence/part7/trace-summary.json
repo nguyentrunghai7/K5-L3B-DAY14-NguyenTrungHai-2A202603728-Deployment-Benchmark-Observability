@@ -1,0 +1,48 @@
+{
+  "slow": {
+    "trace_id": "bfe11dcf6a0fd638f371a615f44865cb",
+    "total_ms": 1762.156,
+    "llm_ms": 1682.3,
+    "spans": [
+      {
+        "name": "agent.retrieve_context",
+        "duration_ms": 20.404
+      },
+      {
+        "name": "chat mock-llm-small",
+        "duration_ms": 1682.3
+      },
+      {
+        "name": "agent.run",
+        "duration_ms": 1755.891
+      },
+      {
+        "name": "POST /ask",
+        "duration_ms": 1762.156
+      }
+    ]
+  },
+  "error": {
+    "trace_id": "150d2803b7cdb61b1a9e926f399ba0da",
+    "total_ms": 104.262,
+    "llm_ms": 80.507,
+    "spans": [
+      {
+        "name": "agent.retrieve_context",
+        "duration_ms": 19.806
+      },
+      {
+        "name": "chat mock-llm-small",
+        "duration_ms": 80.507
+      },
+      {
+        "name": "agent.run",
+        "duration_ms": 100.879
+      },
+      {
+        "name": "POST /ask",
+        "duration_ms": 104.262
+      }
+    ]
+  }
+}

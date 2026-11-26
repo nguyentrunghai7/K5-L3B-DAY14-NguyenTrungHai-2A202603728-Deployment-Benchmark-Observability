@@ -1,0 +1,46 @@
+{
+  "status": "success",
+  "data": {
+    "alerts": [
+      {
+        "labels": {
+          "alertname": "AgentHighErrorRate",
+          "severity": "critical"
+        },
+        "annotations": {
+          "description": "Error rate hiện tại: 17.2% (SLO: < 5%)",
+          "summary": "Error rate /ask vượt 5%"
+        },
+        "state": "firing",
+        "activeAt": "2026-11-26T10:09:27.401817116Z",
+        "value": "1.7196702002355713e-01"
+      },
+      {
+        "labels": {
+          "alertname": "AgentHighLatencyP95",
+          "severity": "warning"
+        },
+        "annotations": {
+          "description": "p95 hiện tại: 1.906s (SLO: < 1s)",
+          "summary": "p95 latency /ask vượt 1 giây"
+        },
+        "state": "firing",
+        "activeAt": "2026-11-26T10:10:52.401817116Z",
+        "value": "1.9060840707964601e+00"
+      },
+      {
+        "labels": {
+          "alertname": "LLMCostBurnRateHigh",
+          "severity": "warning"
+        },
+        "annotations": {
+          "description": "Tốc độ chi tiêu hiện tại: $2.78/giờ",
+          "summary": "Chi phí LLM đang vượt $2/giờ"
+        },
+        "state": "firing",
+        "activeAt": "2026-11-26T10:04:32.571501534Z",
+        "value": "2.782502847457716e+00"
+      }
+    ]
+  }
+}

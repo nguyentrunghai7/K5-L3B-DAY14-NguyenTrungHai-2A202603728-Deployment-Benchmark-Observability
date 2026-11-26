@@ -1,0 +1,28 @@
+services:
+  - type: web
+    name: day14-production-agent
+    runtime: docker
+    rootDir: 06-lab-complete
+    dockerfilePath: ./Dockerfile
+    dockerContext: .
+    plan: free
+    healthCheckPath: /health
+    envVars:
+      - key: ENVIRONMENT
+        value: production
+      - key: AGENT_API_KEY
+        generateValue: true
+      - key: REDIS_URL
+        fromService:
+          type: keyvalue
+          name: day14-redis
+          property: connectionString
+      - key: RATE_LIMIT_PER_MINUTE
+        value: "10"
+      - key: DAILY_BUDGET_USD
+        value: "1"
+  - type: keyvalue
+    name: day14-redis
+    plan: free
+    ipAllowList: []
+    maxmemoryPolicy: noeviction

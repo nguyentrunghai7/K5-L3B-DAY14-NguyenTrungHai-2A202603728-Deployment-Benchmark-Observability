@@ -1,0 +1,3 @@
+REPOSITORY   TAG        IMAGE ID                                                                  CREATED         SIZE
+my-agent     advanced   sha256:a38d6a5d6713bd1a876971ecb633ec8f73b317a0859d8ef440fa74c38a327433   3 minutes ago   240MB
+my-agent     develop    sha256:5dda0a08dcdbbae81db6a80ed03ba6a8ae807fbce652a8e85113f62177e5b944   6 minutes ago   1.67GB

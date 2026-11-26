@@ -1,0 +1,71 @@
+{
+  "develop_image": {
+    "Id": "sha256:5dda0a08dcdbbae81db6a80ed03ba6a8ae807fbce652a8e85113f62177e5b944",
+    "Size": 1667783930,
+    "Created": "2026-11-26T09:42:49.809764737Z"
+  },
+  "develop_health": {
+    "status": 200,
+    "headers": {
+      "date": "Thu, 26 Nov 2026 09:49:05 GMT",
+      "server": "uvicorn",
+      "content-length": "53",
+      "content-type": "application/json",
+      "connection": "close"
+    },
+    "body": {
+      "status": "ok",
+      "uptime_seconds": 0.1,
+      "container": true
+    }
+  },
+  "develop_ask": {
+    "status": 200,
+    "headers": {
+      "date": "Thu, 26 Nov 2026 09:49:05 GMT",
+      "server": "uvicorn",
+      "content-length": "103",
+      "content-type": "application/json",
+      "connection": "close"
+    },
+    "body": {
+      "answer": "Container là cách đóng gói app để chạy ở mọi nơi. Build once, run anywhere!"
+    }
+  },
+  "advanced_image": {
+    "Id": "sha256:a38d6a5d6713bd1a876971ecb633ec8f73b317a0859d8ef440fa74c38a327433",
+    "Size": 239815596,
+    "Created": "2026-11-26T09:45:26.639176756Z"
+  },
+  "advanced_health": {
+    "status": 200,
+    "headers": {
+      "date": "Thu, 26 Nov 2026 09:49:09 GMT",
+      "server": "uvicorn",
+      "content-length": "95",
+      "content-type": "application/json",
+      "connection": "close"
+    },
+    "body": {
+      "status": "ok",
+      "uptime_seconds": 0.2,
+      "version": "2.0.0",
+      "timestamp": "2026-11-26T09:49:09.558335"
+    }
+  },
+  "advanced_ask": {
+    "status": 200,
+    "headers": {
+      "date": "Thu, 26 Nov 2026 09:49:09 GMT",
+      "server": "uvicorn",
+      "content-length": "103",
+      "content-type": "application/json",
+      "connection": "close"
+    },
+    "body": {
+      "answer": "Container là cách đóng gói app để chạy ở mọi nơi. Build once, run anywhere!"
+    }
+  },
+  "docker_images": "REPOSITORY   TAG        IMAGE ID                                                                  CREATED         SIZE\nmy-agent     advanced   sha256:a38d6a5d6713bd1a876971ecb633ec8f73b317a0859d8ef440fa74c38a327433   3 minutes ago   240MB\nmy-agent     develop    sha256:5dda0a08dcdbbae81db6a80ed03ba6a8ae807fbce652a8e85113f62177e5b944   6 minutes ago   1.67GB\n",
+  "reduction_percent": 85.62
+}

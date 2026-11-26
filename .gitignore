@@ -34,3 +34,6 @@ Thumbs.db
 # ── Docker volumes (local dev) ─────────────────────��──────
 data/
 volumes/
+
+# Locust writes here during runs; hand-in copies live at /benchmark-results/.
+/06-lab-complete/benchmark-observability/production/benchmark-results/*.csv

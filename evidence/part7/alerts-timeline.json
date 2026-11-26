@@ -1,0 +1,1846 @@
+[
+  {
+    "unix": 1795687733.7778401,
+    "alerts": [
+      {
+        "labels": {
+          "alertname": "LLMCostBurnRateHigh",
+          "severity": "warning"
+        },
+        "annotations": {
+          "description": "Tốc độ chi tiêu hiện tại: $6.61/giờ",
+          "summary": "Chi phí LLM đang vượt $2/giờ"
+        },
+        "state": "firing",
+        "activeAt": "2026-11-26T10:04:32.571501534Z",
+        "value": "6.613038506978077e+00"
+      }
+    ]
+  },
+  {
+    "unix": 1795687738.788483,
+    "alerts": [
+      {
+        "labels": {
+          "alertname": "AgentInstanceDown",
+          "instance": "172.18.0.3:8000",
+          "job": "agent",
+          "severity": "critical"
+        },
+        "annotations": {
+          "description": "Prometheus không gọi được /metrics của 172.18.0.3:8000 trong 30s",
+          "summary": "Instance agent 172.18.0.3:8000 không scrape được"
+        },
+        "state": "pending",
+        "activeAt": "2026-11-26T10:08:57.401817116Z",
+        "value": "0e+00"
+      },
+      {
+        "labels": {
+          "alertname": "AgentInstanceDown",
+          "instance": "172.18.0.8:8000",
+          "job": "agent",
+          "severity": "critical"
+        },
+        "annotations": {
+          "description": "Prometheus không gọi được /metrics của 172.18.0.8:8000 trong 30s",
+          "summary": "Instance agent 172.18.0.8:8000 không scrape được"
+        },
+        "state": "pending",
+        "activeAt": "2026-11-26T10:08:57.401817116Z",
+        "value": "0e+00"
+      },
+      {
+        "labels": {
+          "alertname": "AgentInstanceDown",
+          "instance": "172.18.0.9:8000",
+          "job": "agent",
+          "severity": "critical"
+        },
+        "annotations": {
+          "description": "Prometheus không gọi được /metrics của 172.18.0.9:8000 trong 30s",
+          "summary": "Instance agent 172.18.0.9:8000 không scrape được"
+        },
+        "state": "pending",
+        "activeAt": "2026-11-26T10:08:57.401817116Z",
+        "value": "0e+00"
+      },
+      {
+        "labels": {
+          "alertname": "LLMCostBurnRateHigh",
+          "severity": "warning"
+        },
+        "annotations": {
+          "description": "Tốc độ chi tiêu hiện tại: $6.49/giờ",
+          "summary": "Chi phí LLM đang vượt $2/giờ"
+        },
+        "state": "firing",
+        "activeAt": "2026-11-26T10:04:32.571501534Z",
+        "value": "6.492280182251063e+00"
+      }
+    ]
+  },
+  {
+    "unix": 1795687743.797534,
+    "alerts": [
+      {
+        "labels": {
+          "alertname": "LLMCostBurnRateHigh",
+          "severity": "warning"
+        },
+        "annotations": {
+          "description": "Tốc độ chi tiêu hiện tại: $6.35/giờ",
+          "summary": "Chi phí LLM đang vượt $2/giờ"
+        },
+        "state": "firing",
+        "activeAt": "2026-11-26T10:04:32.571501534Z",
+        "value": "6.350920030904031e+00"
+      },
+      {
+        "labels": {
+          "alertname": "AgentInstanceDown",
+          "instance": "172.18.0.8:8000",
+          "job": "agent",
+          "severity": "critical"
+        },
+        "annotations": {
+          "description": "Prometheus không gọi được /metrics của 172.18.0.8:8000 trong 30s",
+          "summary": "Instance agent 172.18.0.8:8000 không scrape được"
+        },
+        "state": "pending",
+        "activeAt": "2026-11-26T10:08:57.401817116Z",
+        "value": "0e+00"
+      },
+      {
+        "labels": {
+          "alertname": "AgentInstanceDown",
+          "instance": "172.18.0.9:8000",
+          "job": "agent",
+          "severity": "critical"
+        },
+        "annotations": {
+          "description": "Prometheus không gọi được /metrics của 172.18.0.9:8000 trong 30s",
+          "summary": "Instance agent 172.18.0.9:8000 không scrape được"
+        },
+        "state": "pending",
+        "activeAt": "2026-11-26T10:08:57.401817116Z",
+        "value": "0e+00"
+      }
+    ]
+  },
+  {
+    "unix": 1795687748.811959,
+    "alerts": [
+      {
+        "labels": {
+          "alertname": "LLMCostBurnRateHigh",
+          "severity": "warning"
+        },
+        "annotations": {
+          "description": "Tốc độ chi tiêu hiện tại: $6.22/giờ",
+          "summary": "Chi phí LLM đang vượt $2/giờ"
+        },
+        "state": "firing",
+        "activeAt": "2026-11-26T10:04:32.571501534Z",
+        "value": "6.220636135192186e+00"
+      }
+    ]
+  },
+  {
+    "unix": 1795687753.8230567,
+    "alerts": [
+      {
+        "labels": {
+          "alertname": "LLMCostBurnRateHigh",
+          "severity": "warning"
+        },
+        "annotations": {
+          "description": "Tốc độ chi tiêu hiện tại: $6.11/giờ",
+          "summary": "Chi phí LLM đang vượt $2/giờ"
+        },
+        "state": "firing",
+        "activeAt": "2026-11-26T10:04:32.571501534Z",
+        "value": "6.110183481220776e+00"
+      }
+    ]
+  },
+  {
+    "unix": 1795687758.867447,
+    "alerts": [
+      {
+        "labels": {
+          "alertname": "LLMCostBurnRateHigh",
+          "severity": "warning"
+        },
+        "annotations": {
+          "description": "Tốc độ chi tiêu hiện tại: $6.13/giờ",
+          "summary": "Chi phí LLM đang vượt $2/giờ"
+        },
+        "state": "firing",
+        "activeAt": "2026-11-26T10:04:32.571501534Z",
+        "value": "6.1282450015936565e+00"
+      }
+    ]
+  },
+  {
+    "unix": 1795687763.9017582,
+    "alerts": [
+      {
+        "labels": {
+          "alertname": "LLMCostBurnRateHigh",
+          "severity": "warning"
+        },
+        "annotations": {
+          "description": "Tốc độ chi tiêu hiện tại: $6.17/giờ",
+          "summary": "Chi phí LLM đang vượt $2/giờ"
+        },
+        "state": "firing",
+        "activeAt": "2026-11-26T10:04:32.571501534Z",
+        "value": "6.172649666670946e+00"
+      }
+    ]
+  },
+  {
+    "unix": 1795687768.9107716,
+    "alerts": [
+      {
+        "labels": {
+          "alertname": "AgentHighErrorRate",
+          "severity": "critical"
+        },
+        "annotations": {
+          "description": "Error rate hiện tại: 5.345% (SLO: < 5%)",
+          "summary": "Error rate /ask vượt 5%"
+        },
+        "state": "pending",
+        "activeAt": "2026-11-26T10:09:27.401817116Z",
+        "value": "5.345060893098782e-02"
+      },
+      {
+        "labels": {
+          "alertname": "LLMCostBurnRateHigh",
+          "severity": "warning"
+        },
+        "annotations": {
+          "description": "Tốc độ chi tiêu hiện tại: $6.16/giờ",
+          "summary": "Chi phí LLM đang vượt $2/giờ"
+        },
+        "state": "firing",
+        "activeAt": "2026-11-26T10:04:32.571501534Z",
+        "value": "6.161650217120977e+00"
+      }
+    ]
+  },
+  {
+    "unix": 1795687773.9182754,
+    "alerts": [
+      {
+        "labels": {
+          "alertname": "AgentHighErrorRate",
+          "severity": "critical"
+        },
+        "annotations": {
+          "description": "Error rate hiện tại: 7.064% (SLO: < 5%)",
+          "summary": "Error rate /ask vượt 5%"
+        },
+        "state": "pending",
+        "activeAt": "2026-11-26T10:09:27.401817116Z",
+        "value": "7.06436420722135e-02"
+      },
+      {
+        "labels": {
+          "alertname": "LLMCostBurnRateHigh",
+          "severity": "warning"
+        },
+        "annotations": {
+          "description": "Tốc độ chi tiêu hiện tại: $6.10/giờ",
+          "summary": "Chi phí LLM đang vượt $2/giờ"
+        },
+        "state": "firing",
+        "activeAt": "2026-11-26T10:04:32.571501534Z",
+        "value": "6.096701778999076e+00"
+      }
+    ]
+  },
+  {
+    "unix": 1795687778.926331,
+    "alerts": [
+      {
+        "labels": {
+          "alertname": "LLMCostBurnRateHigh",
+          "severity": "warning"
+        },
+        "annotations": {
+          "description": "Tốc độ chi tiêu hiện tại: $5.99/giờ",
+          "summary": "Chi phí LLM đang vượt $2/giờ"
+        },
+        "state": "firing",
+        "activeAt": "2026-11-26T10:04:32.571501534Z",
+        "value": "5.99343223657905e+00"
+      },
+      {
+        "labels": {
+          "alertname": "AgentHighErrorRate",
+          "severity": "critical"
+        },
+        "annotations": {
+          "description": "Error rate hiện tại: 10.06% (SLO: < 5%)",
+          "summary": "Error rate /ask vượt 5%"
+        },
+        "state": "pending",
+        "activeAt": "2026-11-26T10:09:27.401817116Z",
+        "value": "1.0057471264367816e-01"
+      }
+    ]
+  },
+  {
+    "unix": 1795687783.9352536,
+    "alerts": [
+      {
+        "labels": {
+          "alertname": "AgentHighErrorRate",
+          "severity": "critical"
+        },
+        "annotations": {
+          "description": "Error rate hiện tại: 14.67% (SLO: < 5%)",
+          "summary": "Error rate /ask vượt 5%"
+        },
+        "state": "pending",
+        "activeAt": "2026-11-26T10:09:27.401817116Z",
+        "value": "1.466666666666667e-01"
+      },
+      {
+        "labels": {
+          "alertname": "LLMCostBurnRateHigh",
+          "severity": "warning"
+        },
+        "annotations": {
+          "description": "Tốc độ chi tiêu hiện tại: $5.89/giờ",
+          "summary": "Chi phí LLM đang vượt $2/giờ"
+        },
+        "state": "firing",
+        "activeAt": "2026-11-26T10:04:32.571501534Z",
+        "value": "5.888025993441962e+00"
+      }
+    ]
+  },
+  {
+    "unix": 1795687788.998854,
+    "alerts": [
+      {
+        "labels": {
+          "alertname": "AgentHighErrorRate",
+          "severity": "critical"
+        },
+        "annotations": {
+          "description": "Error rate hiện tại: 20.44% (SLO: < 5%)",
+          "summary": "Error rate /ask vượt 5%"
+        },
+        "state": "pending",
+        "activeAt": "2026-11-26T10:09:27.401817116Z",
+        "value": "2.0437956204379565e-01"
+      },
+      {
+        "labels": {
+          "alertname": "LLMCostBurnRateHigh",
+          "severity": "warning"
+        },
+        "annotations": {
+          "description": "Tốc độ chi tiêu hiện tại: $5.80/giờ",
+          "summary": "Chi phí LLM đang vượt $2/giờ"
+        },
+        "state": "firing",
+        "activeAt": "2026-11-26T10:04:32.571501534Z",
+        "value": "5.802427420753514e+00"
+      }
+    ]
+  },
+  {
+    "unix": 1795687794.0096,
+    "alerts": [
+      {
+        "labels": {
+          "alertname": "AgentHighErrorRate",
+          "severity": "critical"
+        },
+        "annotations": {
+          "description": "Error rate hiện tại: 19.98% (SLO: < 5%)",
+          "summary": "Error rate /ask vượt 5%"
+        },
+        "state": "pending",
+        "activeAt": "2026-11-26T10:09:27.401817116Z",
+        "value": "1.9979584557141353e-01"
+      },
+      {
+        "labels": {
+          "alertname": "LLMCostBurnRateHigh",
+          "severity": "warning"
+        },
+        "annotations": {
+          "description": "Tốc độ chi tiêu hiện tại: $5.71/giờ",
+          "summary": "Chi phí LLM đang vượt $2/giờ"
+        },
+        "state": "firing",
+        "activeAt": "2026-11-26T10:04:32.571501534Z",
+        "value": "5.705969125368694e+00"
+      }
+    ]
+  },
+  {
+    "unix": 1795687799.0176067,
+    "alerts": [
+      {
+        "labels": {
+          "alertname": "AgentHighErrorRate",
+          "severity": "critical"
+        },
+        "annotations": {
+          "description": "Error rate hiện tại: 19.83% (SLO: < 5%)",
+          "summary": "Error rate /ask vượt 5%"
+        },
+        "state": "pending",
+        "activeAt": "2026-11-26T10:09:27.401817116Z",
+        "value": "1.983130483260209e-01"
+      },
+      {
+        "labels": {
+          "alertname": "LLMCostBurnRateHigh",
+          "severity": "warning"
+        },
+        "annotations": {
+          "description": "Tốc độ chi tiêu hiện tại: $5.60/giờ",
+          "summary": "Chi phí LLM đang vượt $2/giờ"
+        },
+        "state": "firing",
+        "activeAt": "2026-11-26T10:04:32.571501534Z",
+        "value": "5.600889871940564e+00"
+      }
+    ]
+  },
+  {
+    "unix": 1795687804.0255017,
+    "alerts": [
+      {
+        "labels": {
+          "alertname": "AgentHighErrorRate",
+          "severity": "critical"
+        },
+        "annotations": {
+          "description": "Error rate hiện tại: 19.32% (SLO: < 5%)",
+          "summary": "Error rate /ask vượt 5%"
+        },
+        "state": "pending",
+        "activeAt": "2026-11-26T10:09:27.401817116Z",
+        "value": "1.9324876232231517e-01"
+      },
+      {
+        "labels": {
+          "alertname": "LLMCostBurnRateHigh",
+          "severity": "warning"
+        },
+        "annotations": {
+          "description": "Tốc độ chi tiêu hiện tại: $5.50/giờ",
+          "summary": "Chi phí LLM đang vượt $2/giờ"
+        },
+        "state": "firing",
+        "activeAt": "2026-11-26T10:04:32.571501534Z",
+        "value": "5.50402857393713e+00"
+      }
+    ]
+  },
+  {
+    "unix": 1795687809.0325127,
+    "alerts": [
+      {
+        "labels": {
+          "alertname": "AgentHighErrorRate",
+          "severity": "critical"
+        },
+        "annotations": {
+          "description": "Error rate hiện tại: 19.36% (SLO: < 5%)",
+          "summary": "Error rate /ask vượt 5%"
+        },
+        "state": "pending",
+        "activeAt": "2026-11-26T10:09:27.401817116Z",
+        "value": "1.935572325699389e-01"
+      },
+      {
+        "labels": {
+          "alertname": "LLMCostBurnRateHigh",
+          "severity": "warning"
+        },
+        "annotations": {
+          "description": "Tốc độ chi tiêu hiện tại: $5.41/giờ",
+          "summary": "Chi phí LLM đang vượt $2/giờ"
+        },
+        "state": "firing",
+        "activeAt": "2026-11-26T10:04:32.571501534Z",
+        "value": "5.411220881978588e+00"
+      }
+    ]
+  },
+  {
+    "unix": 1795687814.0391629,
+    "alerts": [
+      {
+        "labels": {
+          "alertname": "AgentHighErrorRate",
+          "severity": "critical"
+        },
+        "annotations": {
+          "description": "Error rate hiện tại: 19.59% (SLO: < 5%)",
+          "summary": "Error rate /ask vượt 5%"
+        },
+        "state": "pending",
+        "activeAt": "2026-11-26T10:09:27.401817116Z",
+        "value": "1.958863858961802e-01"
+      },
+      {
+        "labels": {
+          "alertname": "LLMCostBurnRateHigh",
+          "severity": "warning"
+        },
+        "annotations": {
+          "description": "Tốc độ chi tiêu hiện tại: $5.31/giờ",
+          "summary": "Chi phí LLM đang vượt $2/giờ"
+        },
+        "state": "firing",
+        "activeAt": "2026-11-26T10:04:32.571501534Z",
+        "value": "5.311066637418981e+00"
+      }
+    ]
+  },
+  {
+    "unix": 1795687819.0515068,
+    "alerts": [
+      {
+        "labels": {
+          "alertname": "AgentHighErrorRate",
+          "severity": "critical"
+        },
+        "annotations": {
+          "description": "Error rate hiện tại: 19.32% (SLO: < 5%)",
+          "summary": "Error rate /ask vượt 5%"
+        },
+        "state": "pending",
+        "activeAt": "2026-11-26T10:09:27.401817116Z",
+        "value": "1.9320388349514564e-01"
+      },
+      {
+        "labels": {
+          "alertname": "LLMCostBurnRateHigh",
+          "severity": "warning"
+        },
+        "annotations": {
+          "description": "Tốc độ chi tiêu hiện tại: $5.21/giờ",
+          "summary": "Chi phí LLM đang vượt $2/giờ"
+        },
+        "state": "firing",
+        "activeAt": "2026-11-26T10:04:32.571501534Z",
+        "value": "5.214944711855667e+00"
+      }
+    ]
+  },
+  {
+    "unix": 1795687824.0900414,
+    "alerts": [
+      {
+        "labels": {
+          "alertname": "AgentHighErrorRate",
+          "severity": "critical"
+        },
+        "annotations": {
+          "description": "Error rate hiện tại: 18.53% (SLO: < 5%)",
+          "summary": "Error rate /ask vượt 5%"
+        },
+        "state": "pending",
+        "activeAt": "2026-11-26T10:09:27.401817116Z",
+        "value": "1.8525703200775948e-01"
+      },
+      {
+        "labels": {
+          "alertname": "LLMCostBurnRateHigh",
+          "severity": "warning"
+        },
+        "annotations": {
+          "description": "Tốc độ chi tiêu hiện tại: $5.14/giờ",
+          "summary": "Chi phí LLM đang vượt $2/giờ"
+        },
+        "state": "firing",
+        "activeAt": "2026-11-26T10:04:32.571501534Z",
+        "value": "5.137337612594918e+00"
+      }
+    ]
+  },
+  {
+    "unix": 1795687829.0988634,
+    "alerts": [
+      {
+        "labels": {
+          "alertname": "AgentHighErrorRate",
+          "severity": "critical"
+        },
+        "annotations": {
+          "description": "Error rate hiện tại: 19.48% (SLO: < 5%)",
+          "summary": "Error rate /ask vượt 5%"
+        },
+        "state": "firing",
+        "activeAt": "2026-11-26T10:09:27.401817116Z",
+        "value": "1.9479267116682736e-01"
+      },
+      {
+        "labels": {
+          "alertname": "LLMCostBurnRateHigh",
+          "severity": "warning"
+        },
+        "annotations": {
+          "description": "Tốc độ chi tiêu hiện tại: $5.04/giờ",
+          "summary": "Chi phí LLM đang vượt $2/giờ"
+        },
+        "state": "firing",
+        "activeAt": "2026-11-26T10:04:32.571501534Z",
+        "value": "5.041641067714863e+00"
+      }
+    ]
+  },
+  {
+    "unix": 1795687837.2308357,
+    "alerts": [
+      {
+        "labels": {
+          "alertname": "AgentHighErrorRate",
+          "severity": "critical"
+        },
+        "annotations": {
+          "description": "Error rate hiện tại: 19.13% (SLO: < 5%)",
+          "summary": "Error rate /ask vượt 5%"
+        },
+        "state": "firing",
+        "activeAt": "2026-11-26T10:09:27.401817116Z",
+        "value": "1.912773552179007e-01"
+      },
+      {
+        "labels": {
+          "alertname": "AgentInstanceDown",
+          "instance": "172.18.0.3:8000",
+          "job": "agent",
+          "severity": "critical"
+        },
+        "annotations": {
+          "description": "Prometheus không gọi được /metrics của 172.18.0.3:8000 trong 30s",
+          "summary": "Instance agent 172.18.0.3:8000 không scrape được"
+        },
+        "state": "pending",
+        "activeAt": "2026-11-26T10:10:32.401817116Z",
+        "value": "0e+00"
+      },
+      {
+        "labels": {
+          "alertname": "LLMCostBurnRateHigh",
+          "severity": "warning"
+        },
+        "annotations": {
+          "description": "Tốc độ chi tiêu hiện tại: $4.93/giờ",
+          "summary": "Chi phí LLM đang vượt $2/giờ"
+        },
+        "state": "firing",
+        "activeAt": "2026-11-26T10:04:32.571501534Z",
+        "value": "4.929200518274105e+00"
+      }
+    ]
+  },
+  {
+    "unix": 1795687842.2404313,
+    "alerts": [
+      {
+        "labels": {
+          "alertname": "AgentHighErrorRate",
+          "severity": "critical"
+        },
+        "annotations": {
+          "description": "Error rate hiện tại: 19.05% (SLO: < 5%)",
+          "summary": "Error rate /ask vượt 5%"
+        },
+        "state": "firing",
+        "activeAt": "2026-11-26T10:09:27.401817116Z",
+        "value": "1.905031598037494e-01"
+      },
+      {
+        "labels": {
+          "alertname": "AgentInstanceDown",
+          "instance": "172.18.0.3:8000",
+          "job": "agent",
+          "severity": "critical"
+        },
+        "annotations": {
+          "description": "Prometheus không gọi được /metrics của 172.18.0.3:8000 trong 30s",
+          "summary": "Instance agent 172.18.0.3:8000 không scrape được"
+        },
+        "state": "pending",
+        "activeAt": "2026-11-26T10:10:32.401817116Z",
+        "value": "0e+00"
+      },
+      {
+        "labels": {
+          "alertname": "AgentInstanceDown",
+          "instance": "172.18.0.8:8000",
+          "job": "agent",
+          "severity": "critical"
+        },
+        "annotations": {
+          "description": "Prometheus không gọi được /metrics của 172.18.0.8:8000 trong 30s",
+          "summary": "Instance agent 172.18.0.8:8000 không scrape được"
+        },
+        "state": "pending",
+        "activeAt": "2026-11-26T10:10:37.401817116Z",
+        "value": "0e+00"
+      },
+      {
+        "labels": {
+          "alertname": "AgentInstanceDown",
+          "instance": "172.18.0.9:8000",
+          "job": "agent",
+          "severity": "critical"
+        },
+        "annotations": {
+          "description": "Prometheus không gọi được /metrics của 172.18.0.9:8000 trong 30s",
+          "summary": "Instance agent 172.18.0.9:8000 không scrape được"
+        },
+        "state": "pending",
+        "activeAt": "2026-11-26T10:10:37.401817116Z",
+        "value": "0e+00"
+      },
+      {
+        "labels": {
+          "alertname": "LLMCostBurnRateHigh",
+          "severity": "warning"
+        },
+        "annotations": {
+          "description": "Tốc độ chi tiêu hiện tại: $4.80/giờ",
+          "summary": "Chi phí LLM đang vượt $2/giờ"
+        },
+        "state": "firing",
+        "activeAt": "2026-11-26T10:04:32.571501534Z",
+        "value": "4.801231741330841e+00"
+      }
+    ]
+  },
+  {
+    "unix": 1795687847.2518535,
+    "alerts": [
+      {
+        "labels": {
+          "alertname": "AgentHighErrorRate",
+          "severity": "critical"
+        },
+        "annotations": {
+          "description": "Error rate hiện tại: 18.53% (SLO: < 5%)",
+          "summary": "Error rate /ask vượt 5%"
+        },
+        "state": "firing",
+        "activeAt": "2026-11-26T10:09:27.401817116Z",
+        "value": "1.8533754213702253e-01"
+      },
+      {
+        "labels": {
+          "alertname": "LLMCostBurnRateHigh",
+          "severity": "warning"
+        },
+        "annotations": {
+          "description": "Tốc độ chi tiêu hiện tại: $4.67/giờ",
+          "summary": "Chi phí LLM đang vượt $2/giờ"
+        },
+        "state": "firing",
+        "activeAt": "2026-11-26T10:04:32.571501534Z",
+        "value": "4.670496294767042e+00"
+      }
+    ]
+  },
+  {
+    "unix": 1795687852.265488,
+    "alerts": [
+      {
+        "labels": {
+          "alertname": "AgentHighErrorRate",
+          "severity": "critical"
+        },
+        "annotations": {
+          "description": "Error rate hiện tại: 18.58% (SLO: < 5%)",
+          "summary": "Error rate /ask vượt 5%"
+        },
+        "state": "firing",
+        "activeAt": "2026-11-26T10:09:27.401817116Z",
+        "value": "1.8575063613231552e-01"
+      },
+      {
+        "labels": {
+          "alertname": "LLMCostBurnRateHigh",
+          "severity": "warning"
+        },
+        "annotations": {
+          "description": "Tốc độ chi tiêu hiện tại: $4.56/giờ",
+          "summary": "Chi phí LLM đang vượt $2/giờ"
+        },
+        "state": "firing",
+        "activeAt": "2026-11-26T10:04:32.571501534Z",
+        "value": "4.561365923991889e+00"
+      }
+    ]
+  },
+  {
+    "unix": 1795687857.2781448,
+    "alerts": [
+      {
+        "labels": {
+          "alertname": "AgentHighErrorRate",
+          "severity": "critical"
+        },
+        "annotations": {
+          "description": "Error rate hiện tại: 18.31% (SLO: < 5%)",
+          "summary": "Error rate /ask vượt 5%"
+        },
+        "state": "firing",
+        "activeAt": "2026-11-26T10:09:27.401817116Z",
+        "value": "1.8309859154929575e-01"
+      },
+      {
+        "labels": {
+          "alertname": "AgentHighLatencyP95",
+          "severity": "warning"
+        },
+        "annotations": {
+          "description": "p95 hiện tại: 1.617s (SLO: < 1s)",
+          "summary": "p95 latency /ask vượt 1 giây"
+        },
+        "state": "pending",
+        "activeAt": "2026-11-26T10:10:52.401817116Z",
+        "value": "1.6171568627450978e+00"
+      },
+      {
+        "labels": {
+          "alertname": "LLMCostBurnRateHigh",
+          "severity": "warning"
+        },
+        "annotations": {
+          "description": "Tốc độ chi tiêu hiện tại: $4.46/giờ",
+          "summary": "Chi phí LLM đang vượt $2/giờ"
+        },
+        "state": "firing",
+        "activeAt": "2026-11-26T10:04:32.571501534Z",
+        "value": "4.457588451102089e+00"
+      }
+    ]
+  },
+  {
+    "unix": 1795687862.287232,
+    "alerts": [
+      {
+        "labels": {
+          "alertname": "AgentHighErrorRate",
+          "severity": "critical"
+        },
+        "annotations": {
+          "description": "Error rate hiện tại: 19.1% (SLO: < 5%)",
+          "summary": "Error rate /ask vượt 5%"
+        },
+        "state": "firing",
+        "activeAt": "2026-11-26T10:09:27.401817116Z",
+        "value": "1.9104084321475626e-01"
+      },
+      {
+        "labels": {
+          "alertname": "AgentHighLatencyP95",
+          "severity": "warning"
+        },
+        "annotations": {
+          "description": "p95 hiện tại: 1.712s (SLO: < 1s)",
+          "summary": "p95 latency /ask vượt 1 giây"
+        },
+        "state": "pending",
+        "activeAt": "2026-11-26T10:10:52.401817116Z",
+        "value": "1.7124999999999997e+00"
+      },
+      {
+        "labels": {
+          "alertname": "LLMCostBurnRateHigh",
+          "severity": "warning"
+        },
+        "annotations": {
+          "description": "Tốc độ chi tiêu hiện tại: $4.36/giờ",
+          "summary": "Chi phí LLM đang vượt $2/giờ"
+        },
+        "state": "firing",
+        "activeAt": "2026-11-26T10:04:32.571501534Z",
+        "value": "4.360308362750934e+00"
+      }
+    ]
+  },
+  {
+    "unix": 1795687867.3008819,
+    "alerts": [
+      {
+        "labels": {
+          "alertname": "AgentHighErrorRate",
+          "severity": "critical"
+        },
+        "annotations": {
+          "description": "Error rate hiện tại: 19.32% (SLO: < 5%)",
+          "summary": "Error rate /ask vượt 5%"
+        },
+        "state": "firing",
+        "activeAt": "2026-11-26T10:09:27.401817116Z",
+        "value": "1.9319727891156466e-01"
+      },
+      {
+        "labels": {
+          "alertname": "AgentHighLatencyP95",
+          "severity": "warning"
+        },
+        "annotations": {
+          "description": "p95 hiện tại: 1.784s (SLO: < 1s)",
+          "summary": "p95 latency /ask vượt 1 giây"
+        },
+        "state": "pending",
+        "activeAt": "2026-11-26T10:10:52.401817116Z",
+        "value": "1.7838235294117646e+00"
+      },
+      {
+        "labels": {
+          "alertname": "LLMCostBurnRateHigh",
+          "severity": "warning"
+        },
+        "annotations": {
+          "description": "Tốc độ chi tiêu hiện tại: $4.25/giờ",
+          "summary": "Chi phí LLM đang vượt $2/giờ"
+        },
+        "state": "firing",
+        "activeAt": "2026-11-26T10:04:32.571501534Z",
+        "value": "4.2534693742043075e+00"
+      }
+    ]
+  },
+  {
+    "unix": 1795687872.3121836,
+    "alerts": [
+      {
+        "labels": {
+          "alertname": "AgentHighErrorRate",
+          "severity": "critical"
+        },
+        "annotations": {
+          "description": "Error rate hiện tại: 18.85% (SLO: < 5%)",
+          "summary": "Error rate /ask vượt 5%"
+        },
+        "state": "firing",
+        "activeAt": "2026-11-26T10:09:27.401817116Z",
+        "value": "1.8854748603351956e-01"
+      },
+      {
+        "labels": {
+          "alertname": "AgentHighLatencyP95",
+          "severity": "warning"
+        },
+        "annotations": {
+          "description": "p95 hiện tại: 1.823s (SLO: < 1s)",
+          "summary": "p95 latency /ask vượt 1 giây"
+        },
+        "state": "pending",
+        "activeAt": "2026-11-26T10:10:52.401817116Z",
+        "value": "1.8227722772277224e+00"
+      },
+      {
+        "labels": {
+          "alertname": "LLMCostBurnRateHigh",
+          "severity": "warning"
+        },
+        "annotations": {
+          "description": "Tốc độ chi tiêu hiện tại: $4.14/giờ",
+          "summary": "Chi phí LLM đang vượt $2/giờ"
+        },
+        "state": "firing",
+        "activeAt": "2026-11-26T10:04:32.571501534Z",
+        "value": "4.135288827386162e+00"
+      }
+    ]
+  },
+  {
+    "unix": 1795687877.3213816,
+    "alerts": [
+      {
+        "labels": {
+          "alertname": "AgentHighErrorRate",
+          "severity": "critical"
+        },
+        "annotations": {
+          "description": "Error rate hiện tại: 19.83% (SLO: < 5%)",
+          "summary": "Error rate /ask vượt 5%"
+        },
+        "state": "firing",
+        "activeAt": "2026-11-26T10:09:27.401817116Z",
+        "value": "1.9828815977175465e-01"
+      },
+      {
+        "labels": {
+          "alertname": "AgentHighLatencyP95",
+          "severity": "warning"
+        },
+        "annotations": {
+          "description": "p95 hiện tại: 1.853s (SLO: < 1s)",
+          "summary": "p95 latency /ask vượt 1 giây"
+        },
+        "state": "pending",
+        "activeAt": "2026-11-26T10:10:52.401817116Z",
+        "value": "1.8527310924369744e+00"
+      },
+      {
+        "labels": {
+          "alertname": "LLMCostBurnRateHigh",
+          "severity": "warning"
+        },
+        "annotations": {
+          "description": "Tốc độ chi tiêu hiện tại: $4.05/giờ",
+          "summary": "Chi phí LLM đang vượt $2/giờ"
+        },
+        "state": "firing",
+        "activeAt": "2026-11-26T10:04:32.571501534Z",
+        "value": "4.049095282622429e+00"
+      }
+    ]
+  },
+  {
+    "unix": 1795687882.3306413,
+    "alerts": [
+      {
+        "labels": {
+          "alertname": "AgentHighErrorRate",
+          "severity": "critical"
+        },
+        "annotations": {
+          "description": "Error rate hiện tại: 20.44% (SLO: < 5%)",
+          "summary": "Error rate /ask vượt 5%"
+        },
+        "state": "firing",
+        "activeAt": "2026-11-26T10:09:27.401817116Z",
+        "value": "2.0441176470588238e-01"
+      },
+      {
+        "labels": {
+          "alertname": "AgentHighLatencyP95",
+          "severity": "warning"
+        },
+        "annotations": {
+          "description": "p95 hiện tại: 1.866s (SLO: < 1s)",
+          "summary": "p95 latency /ask vượt 1 giây"
+        },
+        "state": "pending",
+        "activeAt": "2026-11-26T10:10:52.401817116Z",
+        "value": "1.8661417322834644e+00"
+      },
+      {
+        "labels": {
+          "alertname": "LLMCostBurnRateHigh",
+          "severity": "warning"
+        },
+        "annotations": {
+          "description": "Tốc độ chi tiêu hiện tại: $3.95/giờ",
+          "summary": "Chi phí LLM đang vượt $2/giờ"
+        },
+        "state": "firing",
+        "activeAt": "2026-11-26T10:04:32.571501534Z",
+        "value": "3.9514086817294665e+00"
+      }
+    ]
+  },
+  {
+    "unix": 1795687887.339894,
+    "alerts": [
+      {
+        "labels": {
+          "alertname": "AgentHighErrorRate",
+          "severity": "critical"
+        },
+        "annotations": {
+          "description": "Error rate hiện tại: 19.54% (SLO: < 5%)",
+          "summary": "Error rate /ask vượt 5%"
+        },
+        "state": "firing",
+        "activeAt": "2026-11-26T10:09:27.401817116Z",
+        "value": "1.9541984732824427e-01"
+      },
+      {
+        "labels": {
+          "alertname": "AgentHighLatencyP95",
+          "severity": "warning"
+        },
+        "annotations": {
+          "description": "p95 hiện tại: 1.885s (SLO: < 1s)",
+          "summary": "p95 latency /ask vượt 1 giây"
+        },
+        "state": "pending",
+        "activeAt": "2026-11-26T10:10:52.401817116Z",
+        "value": "1.8846830985915493e+00"
+      },
+      {
+        "labels": {
+          "alertname": "LLMCostBurnRateHigh",
+          "severity": "warning"
+        },
+        "annotations": {
+          "description": "Tốc độ chi tiêu hiện tại: $3.85/giờ",
+          "summary": "Chi phí LLM đang vượt $2/giờ"
+        },
+        "state": "firing",
+        "activeAt": "2026-11-26T10:04:32.571501534Z",
+        "value": "3.8532852283514067e+00"
+      }
+    ]
+  },
+  {
+    "unix": 1795687892.3660212,
+    "alerts": [
+      {
+        "labels": {
+          "alertname": "AgentHighErrorRate",
+          "severity": "critical"
+        },
+        "annotations": {
+          "description": "Error rate hiện tại: 19.54% (SLO: < 5%)",
+          "summary": "Error rate /ask vượt 5%"
+        },
+        "state": "firing",
+        "activeAt": "2026-11-26T10:09:27.401817116Z",
+        "value": "1.9535142343397544e-01"
+      },
+      {
+        "labels": {
+          "alertname": "AgentHighLatencyP95",
+          "severity": "warning"
+        },
+        "annotations": {
+          "description": "p95 hiện tại: 1.898s (SLO: < 1s)",
+          "summary": "p95 latency /ask vượt 1 giây"
+        },
+        "state": "pending",
+        "activeAt": "2026-11-26T10:10:52.401817116Z",
+        "value": "1.897755594203932e+00"
+      },
+      {
+        "labels": {
+          "alertname": "LLMCostBurnRateHigh",
+          "severity": "warning"
+        },
+        "annotations": {
+          "description": "Tốc độ chi tiêu hiện tại: $3.87/giờ",
+          "summary": "Chi phí LLM đang vượt $2/giờ"
+        },
+        "state": "firing",
+        "activeAt": "2026-11-26T10:04:32.571501534Z",
+        "value": "3.8718656620817455e+00"
+      }
+    ]
+  },
+  {
+    "unix": 1795687897.3760774,
+    "alerts": [
+      {
+        "labels": {
+          "alertname": "AgentHighErrorRate",
+          "severity": "critical"
+        },
+        "annotations": {
+          "description": "Error rate hiện tại: 18.87% (SLO: < 5%)",
+          "summary": "Error rate /ask vượt 5%"
+        },
+        "state": "firing",
+        "activeAt": "2026-11-26T10:09:27.401817116Z",
+        "value": "1.8867578591985287e-01"
+      },
+      {
+        "labels": {
+          "alertname": "AgentHighLatencyP95",
+          "severity": "warning"
+        },
+        "annotations": {
+          "description": "p95 hiện tại: 1.904s (SLO: < 1s)",
+          "summary": "p95 latency /ask vượt 1 giây"
+        },
+        "state": "pending",
+        "activeAt": "2026-11-26T10:10:52.401817116Z",
+        "value": "1.9036878423296397e+00"
+      },
+      {
+        "labels": {
+          "alertname": "LLMCostBurnRateHigh",
+          "severity": "warning"
+        },
+        "annotations": {
+          "description": "Tốc độ chi tiêu hiện tại: $3.90/giờ",
+          "summary": "Chi phí LLM đang vượt $2/giờ"
+        },
+        "state": "firing",
+        "activeAt": "2026-11-26T10:04:32.571501534Z",
+        "value": "3.895520472429958e+00"
+      }
+    ]
+  },
+  {
+    "unix": 1795687902.389544,
+    "alerts": [
+      {
+        "labels": {
+          "alertname": "AgentHighErrorRate",
+          "severity": "critical"
+        },
+        "annotations": {
+          "description": "Error rate hiện tại: 18.87% (SLO: < 5%)",
+          "summary": "Error rate /ask vượt 5%"
+        },
+        "state": "firing",
+        "activeAt": "2026-11-26T10:09:27.401817116Z",
+        "value": "1.8870013955283707e-01"
+      },
+      {
+        "labels": {
+          "alertname": "AgentHighLatencyP95",
+          "severity": "warning"
+        },
+        "annotations": {
+          "description": "p95 hiện tại: 1.906s (SLO: < 1s)",
+          "summary": "p95 latency /ask vượt 1 giây"
+        },
+        "state": "pending",
+        "activeAt": "2026-11-26T10:10:52.401817116Z",
+        "value": "1.9055682285014923e+00"
+      },
+      {
+        "labels": {
+          "alertname": "LLMCostBurnRateHigh",
+          "severity": "warning"
+        },
+        "annotations": {
+          "description": "Tốc độ chi tiêu hiện tại: $3.92/giờ",
+          "summary": "Chi phí LLM đang vượt $2/giờ"
+        },
+        "state": "firing",
+        "activeAt": "2026-11-26T10:04:32.571501534Z",
+        "value": "3.920469566864833e+00"
+      }
+    ]
+  },
+  {
+    "unix": 1795687907.3995402,
+    "alerts": [
+      {
+        "labels": {
+          "alertname": "LLMCostBurnRateHigh",
+          "severity": "warning"
+        },
+        "annotations": {
+          "description": "Tốc độ chi tiêu hiện tại: $3.95/giờ",
+          "summary": "Chi phí LLM đang vượt $2/giờ"
+        },
+        "state": "firing",
+        "activeAt": "2026-11-26T10:04:32.571501534Z",
+        "value": "3.946731339649181e+00"
+      },
+      {
+        "labels": {
+          "alertname": "AgentHighErrorRate",
+          "severity": "critical"
+        },
+        "annotations": {
+          "description": "Error rate hiện tại: 19.22% (SLO: < 5%)",
+          "summary": "Error rate /ask vượt 5%"
+        },
+        "state": "firing",
+        "activeAt": "2026-11-26T10:09:27.401817116Z",
+        "value": "1.9219103683652622e-01"
+      },
+      {
+        "labels": {
+          "alertname": "AgentHighLatencyP95",
+          "severity": "warning"
+        },
+        "annotations": {
+          "description": "p95 hiện tại: 1.903s (SLO: < 1s)",
+          "summary": "p95 latency /ask vượt 1 giây"
+        },
+        "state": "pending",
+        "activeAt": "2026-11-26T10:10:52.401817116Z",
+        "value": "1.9034198113207548e+00"
+      }
+    ]
+  },
+  {
+    "unix": 1795687912.4084322,
+    "alerts": [
+      {
+        "labels": {
+          "alertname": "AgentHighErrorRate",
+          "severity": "critical"
+        },
+        "annotations": {
+          "description": "Error rate hiện tại: 19.74% (SLO: < 5%)",
+          "summary": "Error rate /ask vượt 5%"
+        },
+        "state": "firing",
+        "activeAt": "2026-11-26T10:09:27.401817116Z",
+        "value": "1.9739952718676124e-01"
+      },
+      {
+        "labels": {
+          "alertname": "AgentHighLatencyP95",
+          "severity": "warning"
+        },
+        "annotations": {
+          "description": "p95 hiện tại: 1.899s (SLO: < 1s)",
+          "summary": "p95 latency /ask vượt 1 giây"
+        },
+        "state": "pending",
+        "activeAt": "2026-11-26T10:10:52.401817116Z",
+        "value": "1.899268292682927e+00"
+      },
+      {
+        "labels": {
+          "alertname": "LLMCostBurnRateHigh",
+          "severity": "warning"
+        },
+        "annotations": {
+          "description": "Tốc độ chi tiêu hiện tại: $3.97/giờ",
+          "summary": "Chi phí LLM đang vượt $2/giờ"
+        },
+        "state": "firing",
+        "activeAt": "2026-11-26T10:04:32.571501534Z",
+        "value": "3.9734598627707034e+00"
+      }
+    ]
+  },
+  {
+    "unix": 1795687917.4165123,
+    "alerts": [
+      {
+        "labels": {
+          "alertname": "AgentHighErrorRate",
+          "severity": "critical"
+        },
+        "annotations": {
+          "description": "Error rate hiện tại: 20.28% (SLO: < 5%)",
+          "summary": "Error rate /ask vượt 5%"
+        },
+        "state": "firing",
+        "activeAt": "2026-11-26T10:09:27.401817116Z",
+        "value": "2.0284697508896798e-01"
+      },
+      {
+        "labels": {
+          "alertname": "AgentHighLatencyP95",
+          "severity": "warning"
+        },
+        "annotations": {
+          "description": "p95 hiện tại: 1.896s (SLO: < 1s)",
+          "summary": "p95 latency /ask vượt 1 giây"
+        },
+        "state": "pending",
+        "activeAt": "2026-11-26T10:10:52.401817116Z",
+        "value": "1.8955583756345176e+00"
+      },
+      {
+        "labels": {
+          "alertname": "LLMCostBurnRateHigh",
+          "severity": "warning"
+        },
+        "annotations": {
+          "description": "Tốc độ chi tiêu hiện tại: $3.96/giờ",
+          "summary": "Chi phí LLM đang vượt $2/giờ"
+        },
+        "state": "firing",
+        "activeAt": "2026-11-26T10:04:32.571501534Z",
+        "value": "3.955809355932374e+00"
+      }
+    ]
+  },
+  {
+    "unix": 1795687922.424831,
+    "alerts": [
+      {
+        "labels": {
+          "alertname": "AgentHighErrorRate",
+          "severity": "critical"
+        },
+        "annotations": {
+          "description": "Error rate hiện tại: 20.69% (SLO: < 5%)",
+          "summary": "Error rate /ask vượt 5%"
+        },
+        "state": "firing",
+        "activeAt": "2026-11-26T10:09:27.401817116Z",
+        "value": "2.0685579196217493e-01"
+      },
+      {
+        "labels": {
+          "alertname": "AgentHighLatencyP95",
+          "severity": "warning"
+        },
+        "annotations": {
+          "description": "p95 hiện tại: 1.896s (SLO: < 1s)",
+          "summary": "p95 latency /ask vượt 1 giây"
+        },
+        "state": "pending",
+        "activeAt": "2026-11-26T10:10:52.401817116Z",
+        "value": "1.8957070707070702e+00"
+      },
+      {
+        "labels": {
+          "alertname": "LLMCostBurnRateHigh",
+          "severity": "warning"
+        },
+        "annotations": {
+          "description": "Tốc độ chi tiêu hiện tại: $3.87/giờ",
+          "summary": "Chi phí LLM đang vượt $2/giờ"
+        },
+        "state": "firing",
+        "activeAt": "2026-11-26T10:04:32.571501534Z",
+        "value": "3.8652046779662648e+00"
+      }
+    ]
+  },
+  {
+    "unix": 1795687927.4333916,
+    "alerts": [
+      {
+        "labels": {
+          "alertname": "AgentHighErrorRate",
+          "severity": "critical"
+        },
+        "annotations": {
+          "description": "Error rate hiện tại: 20.64% (SLO: < 5%)",
+          "summary": "Error rate /ask vượt 5%"
+        },
+        "state": "firing",
+        "activeAt": "2026-11-26T10:09:27.401817116Z",
+        "value": "2.0640569395017794e-01"
+      },
+      {
+        "labels": {
+          "alertname": "AgentHighLatencyP95",
+          "severity": "warning"
+        },
+        "annotations": {
+          "description": "p95 hiện tại: 1.898s (SLO: < 1s)",
+          "summary": "p95 latency /ask vượt 1 giây"
+        },
+        "state": "pending",
+        "activeAt": "2026-11-26T10:10:52.401817116Z",
+        "value": "1.8981435643564357e+00"
+      },
+      {
+        "labels": {
+          "alertname": "LLMCostBurnRateHigh",
+          "severity": "warning"
+        },
+        "annotations": {
+          "description": "Tốc độ chi tiêu hiện tại: $3.76/giờ",
+          "summary": "Chi phí LLM đang vượt $2/giờ"
+        },
+        "state": "firing",
+        "activeAt": "2026-11-26T10:04:32.571501534Z",
+        "value": "3.756585966101852e+00"
+      }
+    ]
+  },
+  {
+    "unix": 1795687932.4419584,
+    "alerts": [
+      {
+        "labels": {
+          "alertname": "AgentHighErrorRate",
+          "severity": "critical"
+        },
+        "annotations": {
+          "description": "Error rate hiện tại: 19.95% (SLO: < 5%)",
+          "summary": "Error rate /ask vượt 5%"
+        },
+        "state": "firing",
+        "activeAt": "2026-11-26T10:09:27.401817116Z",
+        "value": "1.9952494061757722e-01"
+      },
+      {
+        "labels": {
+          "alertname": "AgentHighLatencyP95",
+          "severity": "warning"
+        },
+        "annotations": {
+          "description": "p95 hiện tại: 1.903s (SLO: < 1s)",
+          "summary": "p95 latency /ask vượt 1 giây"
+        },
+        "state": "pending",
+        "activeAt": "2026-11-26T10:10:52.401817116Z",
+        "value": "1.9026066350710902e+00"
+      },
+      {
+        "labels": {
+          "alertname": "LLMCostBurnRateHigh",
+          "severity": "warning"
+        },
+        "annotations": {
+          "description": "Tốc độ chi tiêu hiện tại: $3.65/giờ",
+          "summary": "Chi phí LLM đang vượt $2/giờ"
+        },
+        "state": "firing",
+        "activeAt": "2026-11-26T10:04:32.571501534Z",
+        "value": "3.6490692203391335e+00"
+      }
+    ]
+  },
+  {
+    "unix": 1795687937.4502633,
+    "alerts": [
+      {
+        "labels": {
+          "alertname": "AgentHighErrorRate",
+          "severity": "critical"
+        },
+        "annotations": {
+          "description": "Error rate hiện tại: 20.26% (SLO: < 5%)",
+          "summary": "Error rate /ask vượt 5%"
+        },
+        "state": "firing",
+        "activeAt": "2026-11-26T10:09:27.401817116Z",
+        "value": "2.026221692491061e-01"
+      },
+      {
+        "labels": {
+          "alertname": "AgentHighLatencyP95",
+          "severity": "warning"
+        },
+        "annotations": {
+          "description": "p95 hiện tại: 1.903s (SLO: < 1s)",
+          "summary": "p95 latency /ask vượt 1 giây"
+        },
+        "state": "pending",
+        "activeAt": "2026-11-26T10:10:52.401817116Z",
+        "value": "1.9029620853080569e+00"
+      },
+      {
+        "labels": {
+          "alertname": "LLMCostBurnRateHigh",
+          "severity": "warning"
+        },
+        "annotations": {
+          "description": "Tốc độ chi tiêu hiện tại: $3.54/giờ",
+          "summary": "Chi phí LLM đang vượt $2/giờ"
+        },
+        "state": "firing",
+        "activeAt": "2026-11-26T10:04:32.571501534Z",
+        "value": "3.5397274576272615e+00"
+      }
+    ]
+  },
+  {
+    "unix": 1795687942.458845,
+    "alerts": [
+      {
+        "labels": {
+          "alertname": "AgentHighErrorRate",
+          "severity": "critical"
+        },
+        "annotations": {
+          "description": "Error rate hiện tại: 20.86% (SLO: < 5%)",
+          "summary": "Error rate /ask vượt 5%"
+        },
+        "state": "firing",
+        "activeAt": "2026-11-26T10:09:27.401817116Z",
+        "value": "2.0863309352517984e-01"
+      },
+      {
+        "labels": {
+          "alertname": "AgentHighLatencyP95",
+          "severity": "warning"
+        },
+        "annotations": {
+          "description": "p95 hiện tại: 1.904s (SLO: < 1s)",
+          "summary": "p95 latency /ask vượt 1 giây"
+        },
+        "state": "pending",
+        "activeAt": "2026-11-26T10:10:52.401817116Z",
+        "value": "1.9044600938967136e+00"
+      },
+      {
+        "labels": {
+          "alertname": "LLMCostBurnRateHigh",
+          "severity": "warning"
+        },
+        "annotations": {
+          "description": "Tốc độ chi tiêu hiện tại: $3.43/giờ",
+          "summary": "Chi phí LLM đang vượt $2/giờ"
+        },
+        "state": "firing",
+        "activeAt": "2026-11-26T10:04:32.571501534Z",
+        "value": "3.429475932203524e+00"
+      }
+    ]
+  },
+  {
+    "unix": 1795687947.4672186,
+    "alerts": [
+      {
+        "labels": {
+          "alertname": "AgentHighErrorRate",
+          "severity": "critical"
+        },
+        "annotations": {
+          "description": "Error rate hiện tại: 20.86% (SLO: < 5%)",
+          "summary": "Error rate /ask vượt 5%"
+        },
+        "state": "firing",
+        "activeAt": "2026-11-26T10:09:27.401817116Z",
+        "value": "2.0858164481525626e-01"
+      },
+      {
+        "labels": {
+          "alertname": "AgentHighLatencyP95",
+          "severity": "warning"
+        },
+        "annotations": {
+          "description": "p95 hiện tại: 1.901s (SLO: < 1s)",
+          "summary": "p95 latency /ask vượt 1 giây"
+        },
+        "state": "pending",
+        "activeAt": "2026-11-26T10:10:52.401817116Z",
+        "value": "1.9005924170616113e+00"
+      },
+      {
+        "labels": {
+          "alertname": "LLMCostBurnRateHigh",
+          "severity": "warning"
+        },
+        "annotations": {
+          "description": "Tốc độ chi tiêu hiện tại: $3.32/giờ",
+          "summary": "Chi phí LLM đang vượt $2/giờ"
+        },
+        "state": "firing",
+        "activeAt": "2026-11-26T10:04:32.571501534Z",
+        "value": "3.3182871864408052e+00"
+      }
+    ]
+  },
+  {
+    "unix": 1795687952.4775734,
+    "alerts": [
+      {
+        "labels": {
+          "alertname": "AgentHighErrorRate",
+          "severity": "critical"
+        },
+        "annotations": {
+          "description": "Error rate hiện tại: 20.88% (SLO: < 5%)",
+          "summary": "Error rate /ask vượt 5%"
+        },
+        "state": "firing",
+        "activeAt": "2026-11-26T10:09:27.401817116Z",
+        "value": "2.0877817319098457e-01"
+      },
+      {
+        "labels": {
+          "alertname": "AgentHighLatencyP95",
+          "severity": "warning"
+        },
+        "annotations": {
+          "description": "p95 hiện tại: 1.899s (SLO: < 1s)",
+          "summary": "p95 latency /ask vượt 1 giây"
+        },
+        "state": "pending",
+        "activeAt": "2026-11-26T10:10:52.401817116Z",
+        "value": "1.8991626794258372e+00"
+      },
+      {
+        "labels": {
+          "alertname": "LLMCostBurnRateHigh",
+          "severity": "warning"
+        },
+        "annotations": {
+          "description": "Tốc độ chi tiêu hiện tại: $3.21/giờ",
+          "summary": "Chi phí LLM đang vượt $2/giờ"
+        },
+        "state": "firing",
+        "activeAt": "2026-11-26T10:04:32.571501534Z",
+        "value": "3.2060367457628285e+00"
+      }
+    ]
+  },
+  {
+    "unix": 1795687957.4875653,
+    "alerts": [
+      {
+        "labels": {
+          "alertname": "AgentHighErrorRate",
+          "severity": "critical"
+        },
+        "annotations": {
+          "description": "Error rate hiện tại: 19.67% (SLO: < 5%)",
+          "summary": "Error rate /ask vượt 5%"
+        },
+        "state": "firing",
+        "activeAt": "2026-11-26T10:09:27.401817116Z",
+        "value": "1.966626936829559e-01"
+      },
+      {
+        "labels": {
+          "alertname": "AgentHighLatencyP95",
+          "severity": "warning"
+        },
+        "annotations": {
+          "description": "p95 hiện tại: 1.901s (SLO: < 1s)",
+          "summary": "p95 latency /ask vượt 1 giây"
+        },
+        "state": "pending",
+        "activeAt": "2026-11-26T10:10:52.401817116Z",
+        "value": "1.901061320754717e+00"
+      },
+      {
+        "labels": {
+          "alertname": "LLMCostBurnRateHigh",
+          "severity": "warning"
+        },
+        "annotations": {
+          "description": "Tốc độ chi tiêu hiện tại: $3.10/giờ",
+          "summary": "Chi phí LLM đang vượt $2/giờ"
+        },
+        "state": "firing",
+        "activeAt": "2026-11-26T10:04:32.571501534Z",
+        "value": "3.095854779661127e+00"
+      }
+    ]
+  },
+  {
+    "unix": 1795687962.4957983,
+    "alerts": [
+      {
+        "labels": {
+          "alertname": "AgentHighErrorRate",
+          "severity": "critical"
+        },
+        "annotations": {
+          "description": "Error rate hiện tại: 19% (SLO: < 5%)",
+          "summary": "Error rate /ask vượt 5%"
+        },
+        "state": "firing",
+        "activeAt": "2026-11-26T10:09:27.401817116Z",
+        "value": "1.8996415770609318e-01"
+      },
+      {
+        "labels": {
+          "alertname": "AgentHighLatencyP95",
+          "severity": "warning"
+        },
+        "annotations": {
+          "description": "p95 hiện tại: 1.904s (SLO: < 1s)",
+          "summary": "p95 latency /ask vượt 1 giây"
+        },
+        "state": "pending",
+        "activeAt": "2026-11-26T10:10:52.401817116Z",
+        "value": "1.9040137614678898e+00"
+      },
+      {
+        "labels": {
+          "alertname": "LLMCostBurnRateHigh",
+          "severity": "warning"
+        },
+        "annotations": {
+          "description": "Tốc độ chi tiêu hiện tại: $2.99/giờ",
+          "summary": "Chi phí LLM đang vượt $2/giờ"
+        },
+        "state": "firing",
+        "activeAt": "2026-11-26T10:04:32.571501534Z",
+        "value": "2.9917775593221365e+00"
+      }
+    ]
+  },
+  {
+    "unix": 1795687967.504416,
+    "alerts": [
+      {
+        "labels": {
+          "alertname": "AgentHighErrorRate",
+          "severity": "critical"
+        },
+        "annotations": {
+          "description": "Error rate hiện tại: 17.99% (SLO: < 5%)",
+          "summary": "Error rate /ask vượt 5%"
+        },
+        "state": "firing",
+        "activeAt": "2026-11-26T10:09:27.401817116Z",
+        "value": "1.7985611510791366e-01"
+      },
+      {
+        "labels": {
+          "alertname": "AgentHighLatencyP95",
+          "severity": "warning"
+        },
+        "annotations": {
+          "description": "p95 hiện tại: 1.905s (SLO: < 1s)",
+          "summary": "p95 latency /ask vượt 1 giây"
+        },
+        "state": "pending",
+        "activeAt": "2026-11-26T10:10:52.401817116Z",
+        "value": "1.9052272727272725e+00"
+      },
+      {
+        "labels": {
+          "alertname": "LLMCostBurnRateHigh",
+          "severity": "warning"
+        },
+        "annotations": {
+          "description": "Tốc độ chi tiêu hiện tại: $2.89/giờ",
+          "summary": "Chi phí LLM đang vượt $2/giờ"
+        },
+        "state": "firing",
+        "activeAt": "2026-11-26T10:04:32.571501534Z",
+        "value": "2.888167118644163e+00"
+      }
+    ]
+  },
+  {
+    "unix": 1795687972.513318,
+    "alerts": [
+      {
+        "labels": {
+          "alertname": "AgentHighErrorRate",
+          "severity": "critical"
+        },
+        "annotations": {
+          "description": "Error rate hiện tại: 17.2% (SLO: < 5%)",
+          "summary": "Error rate /ask vượt 5%"
+        },
+        "state": "firing",
+        "activeAt": "2026-11-26T10:09:27.401817116Z",
+        "value": "1.7196702002355713e-01"
+      },
+      {
+        "labels": {
+          "alertname": "AgentHighLatencyP95",
+          "severity": "warning"
+        },
+        "annotations": {
+          "description": "p95 hiện tại: 1.906s (SLO: < 1s)",
+          "summary": "p95 latency /ask vượt 1 giây"
+        },
+        "state": "firing",
+        "activeAt": "2026-11-26T10:10:52.401817116Z",
+        "value": "1.9060840707964601e+00"
+      },
+      {
+        "labels": {
+          "alertname": "LLMCostBurnRateHigh",
+          "severity": "warning"
+        },
+        "annotations": {
+          "description": "Tốc độ chi tiêu hiện tại: $2.78/giờ",
+          "summary": "Chi phí LLM đang vượt $2/giờ"
+        },
+        "state": "firing",
+        "activeAt": "2026-11-26T10:04:32.571501534Z",
+        "value": "2.782502847457716e+00"
+      }
+    ]
+  }
+]

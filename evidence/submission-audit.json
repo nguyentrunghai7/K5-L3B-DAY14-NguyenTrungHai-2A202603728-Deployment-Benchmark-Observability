@@ -1,0 +1,18 @@
+{
+  "local_checks_passed": [
+    "7 load JSON reports with 300 measured requests each",
+    "23/23 eval after KB fix; no regressions",
+    "Locust CSV for 1 and 3 instances",
+    "Error and latency alerts firing together; promtool SUCCESS",
+    "4 PNG screenshots; visually reviewed separately",
+    "Both selected trace IDs have matching real logs",
+    "Part 6 full checker PASS 12/12; Render schema valid",
+    "Protected grader and golden dataset unchanged"
+  ],
+  "part3_public_deployment": "PENDING: reviewed code must reach GitHub and Render account access is required",
+  "cloud_screenshots_missing": [
+    "screenshots/dashboard.png",
+    "screenshots/running.png",
+    "screenshots/test.png"
+  ]
+}

@@ -1,0 +1,51 @@
+time="2026-11-26T16:50:03+07:00" level=warning msg="/mnt/d/AITC/AFT_LAB/LAB14/05-scaling-reliability/production/docker-compose.yml: the attribute `version` is obsolete, it will be ignored, please remove it to avoid potential confusion"
+nginx-1  | /docker-entrypoint.sh: /docker-entrypoint.d/ is not empty, will attempt to perform configuration
+nginx-1  | /docker-entrypoint.sh: Looking for shell scripts in /docker-entrypoint.d/
+nginx-1  | /docker-entrypoint.sh: Launching /docker-entrypoint.d/10-listen-on-ipv6-by-default.sh
+nginx-1  | 10-listen-on-ipv6-by-default.sh: info: Getting the checksum of /etc/nginx/conf.d/default.conf
+nginx-1  | 10-listen-on-ipv6-by-default.sh: info: Enabled listen on IPv6 in /etc/nginx/conf.d/default.conf
+nginx-1  | /docker-entrypoint.sh: Sourcing /docker-entrypoint.d/15-local-resolvers.envsh
+nginx-1  | /docker-entrypoint.sh: Launching /docker-entrypoint.d/20-envsubst-on-templates.sh
+nginx-1  | /docker-entrypoint.sh: Launching /docker-entrypoint.d/30-tune-worker-processes.sh
+nginx-1  | /docker-entrypoint.sh: Configuration complete; ready for start up
+nginx-1  | 172.18.0.1 - - [26/Nov/2026:09:47:47 +0000] "POST /chat HTTP/1.1" 200 241 "-" "Python-urllib/3.14"
+nginx-1  | 172.18.0.1 - - [26/Nov/2026:09:47:47 +0000] "POST /chat HTTP/1.1" 200 275 "-" "Python-urllib/3.14"
+nginx-1  | 172.18.0.1 - - [26/Nov/2026:09:47:47 +0000] "POST /chat HTTP/1.1" 200 268 "-" "Python-urllib/3.14"
+nginx-1  | 172.18.0.1 - - [26/Nov/2026:09:47:47 +0000] "POST /chat HTTP/1.1" 200 278 "-" "Python-urllib/3.14"
+nginx-1  | 172.18.0.1 - - [26/Nov/2026:09:47:47 +0000] "POST /chat HTTP/1.1" 200 272 "-" "Python-urllib/3.14"
+nginx-1  | 172.18.0.1 - - [26/Nov/2026:09:47:47 +0000] "GET /chat/e5ea329d-1936-4ac8-a410-da975e779b2d/history HTTP/1.1" 200 1516 "-" "Python-urllib/3.14"
+nginx-1  | 172.18.0.1 - - [26/Nov/2026:09:47:48 +0000] "POST /chat HTTP/1.1" 200 258 "-" "Python-urllib/3.14"
+nginx-1  | 172.18.0.1 - - [26/Nov/2026:09:47:48 +0000] "POST /chat HTTP/1.1" 200 227 "-" "Python-urllib/3.14"
+nginx-1  | 172.18.0.1 - - [26/Nov/2026:09:47:48 +0000] "POST /chat HTTP/1.1" 200 227 "-" "Python-urllib/3.14"
+nginx-1  | 172.18.0.1 - - [26/Nov/2026:09:47:48 +0000] "POST /chat HTTP/1.1" 200 227 "-" "Python-urllib/3.14"
+nginx-1  | 172.18.0.1 - - [26/Nov/2026:09:47:48 +0000] "POST /chat HTTP/1.1" 200 227 "-" "Python-urllib/3.14"
+nginx-1  | 172.18.0.1 - - [26/Nov/2026:09:47:48 +0000] "POST /chat HTTP/1.1" 200 227 "-" "Python-urllib/3.14"
+nginx-1  | 172.18.0.1 - - [26/Nov/2026:09:47:48 +0000] "POST /chat HTTP/1.1" 200 235 "-" "Python-urllib/3.14"
+nginx-1  | 172.18.0.1 - - [26/Nov/2026:09:47:48 +0000] "POST /chat HTTP/1.1" 200 258 "-" "Python-urllib/3.14"
+nginx-1  | 172.18.0.1 - - [26/Nov/2026:09:47:49 +0000] "POST /chat HTTP/1.1" 200 259 "-" "Python-urllib/3.14"
+nginx-1  | 172.18.0.1 - - [26/Nov/2026:09:47:49 +0000] "POST /chat HTTP/1.1" 200 260 "-" "Python-urllib/3.14"
+nginx-1  | 172.18.0.1 - - [26/Nov/2026:09:47:49 +0000] "GET /chat/e5e644e4-b202-461a-a3af-f1bff1bc8a36/history HTTP/1.1" 200 2690 "-" "Python-urllib/3.14"
+nginx-1  | 172.18.0.1 - - [26/Nov/2026:09:47:50 +0000] "POST /chat HTTP/1.1" 200 286 "-" "Python-urllib/3.14"
+nginx-1  | 172.18.0.1 - - [26/Nov/2026:09:48:20 +0000] "POST /chat HTTP/1.1" 499 0 "-" "Python-urllib/3.14"
+nginx-1  | 172.18.0.1 - - [26/Nov/2026:09:49:11 +0000] "POST /chat HTTP/1.1" 200 241 "-" "Python-urllib/3.14"
+nginx-1  | 172.18.0.1 - - [26/Nov/2026:09:49:11 +0000] "POST /chat HTTP/1.1" 200 244 "-" "Python-urllib/3.14"
+nginx-1  | 172.18.0.1 - - [26/Nov/2026:09:49:12 +0000] "POST /chat HTTP/1.1" 200 237 "-" "Python-urllib/3.14"
+nginx-1  | 172.18.0.1 - - [26/Nov/2026:09:49:12 +0000] "POST /chat HTTP/1.1" 200 255 "-" "Python-urllib/3.14"
+nginx-1  | 172.18.0.1 - - [26/Nov/2026:09:49:12 +0000] "POST /chat HTTP/1.1" 200 272 "-" "Python-urllib/3.14"
+nginx-1  | 172.18.0.1 - - [26/Nov/2026:09:49:12 +0000] "GET /chat/c6a29b96-2c99-4611-b58e-370bc2948aba/history HTTP/1.1" 200 1431 "-" "Python-urllib/3.14"
+nginx-1  | 172.18.0.1 - - [26/Nov/2026:09:49:12 +0000] "POST /chat HTTP/1.1" 200 235 "-" "Python-urllib/3.14"
+nginx-1  | 172.18.0.1 - - [26/Nov/2026:09:49:12 +0000] "POST /chat HTTP/1.1" 200 235 "-" "Python-urllib/3.14"
+nginx-1  | 172.18.0.1 - - [26/Nov/2026:09:49:12 +0000] "POST /chat HTTP/1.1" 200 258 "-" "Python-urllib/3.14"
+nginx-1  | 172.18.0.1 - - [26/Nov/2026:09:49:12 +0000] "POST /chat HTTP/1.1" 200 227 "-" "Python-urllib/3.14"
+nginx-1  | 172.18.0.1 - - [26/Nov/2026:09:49:13 +0000] "POST /chat HTTP/1.1" 200 227 "-" "Python-urllib/3.14"
+nginx-1  | 172.18.0.1 - - [26/Nov/2026:09:49:13 +0000] "POST /chat HTTP/1.1" 200 227 "-" "Python-urllib/3.14"
+nginx-1  | 172.18.0.1 - - [26/Nov/2026:09:49:13 +0000] "POST /chat HTTP/1.1" 200 235 "-" "Python-urllib/3.14"
+nginx-1  | 172.18.0.1 - - [26/Nov/2026:09:49:13 +0000] "POST /chat HTTP/1.1" 200 258 "-" "Python-urllib/3.14"
+nginx-1  | 172.18.0.1 - - [26/Nov/2026:09:49:13 +0000] "POST /chat HTTP/1.1" 200 236 "-" "Python-urllib/3.14"
+nginx-1  | 172.18.0.1 - - [26/Nov/2026:09:49:13 +0000] "POST /chat HTTP/1.1" 200 237 "-" "Python-urllib/3.14"
+nginx-1  | 172.18.0.1 - - [26/Nov/2026:09:49:13 +0000] "GET /chat/1490f3a2-7f09-45a1-8076-ef057cb72706/history HTTP/1.1" 200 2660 "-" "Python-urllib/3.14"
+nginx-1  | 2026/11/26 09:49:16 [error] 43#43: *46 upstream timed out (110: Operation timed out) while connecting to upstream, client: 172.18.0.1, server: , request: "POST /chat HTTP/1.1", upstream: "http://172.18.0.3:8000/chat", host: "127.0.0.1:8080"
+nginx-1  | 172.18.0.1 - - [26/Nov/2026:09:49:16 +0000] "POST /chat HTTP/1.1" 200 263 "-" "Python-urllib/3.14"
+nginx-1  | 172.18.0.1 - - [26/Nov/2026:09:49:16 +0000] "POST /chat HTTP/1.1" 200 255 "-" "Python-urllib/3.14"
+nginx-1  | 172.18.0.1 - - [26/Nov/2026:09:49:17 +0000] "POST /chat HTTP/1.1" 200 263 "-" "Python-urllib/3.14"
+nginx-1  | 172.18.0.1 - - [26/Nov/2026:09:49:17 +0000] "GET /chat/1490f3a2-7f09-45a1-8076-ef057cb72706/history HTTP/1.1" 200 2710 "-" "Python-urllib/3.14"

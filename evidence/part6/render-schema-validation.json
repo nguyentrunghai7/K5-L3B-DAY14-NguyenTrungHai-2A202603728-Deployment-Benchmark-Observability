@@ -1,0 +1,8 @@
+{
+  "schema": "https://render.com/schema/render.yaml.json",
+  "files": [
+    "render.yaml",
+    "06-lab-complete/render.yaml"
+  ],
+  "valid": true
+}

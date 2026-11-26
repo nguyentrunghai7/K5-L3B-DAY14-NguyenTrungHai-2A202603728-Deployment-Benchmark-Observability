@@ -80,6 +80,10 @@ LLM_REQUESTS = Counter(
     "llm_requests_total", "Số lần gọi LLM",
     ["model", "status"],
 )
+QUESTION_LENGTH = Histogram(
+    "agent_question_length_chars", "Question length in characters",
+    buckets=(20, 50, 100, 200, 500, 1000, 2000),
+)
 LLM_LATENCY = Histogram(
     "llm_request_duration_seconds", "Latency của LLM call",
     ["model"], buckets=LATENCY_BUCKETS,
@@ -154,6 +158,7 @@ class AskResponse(BaseModel):
 
 @app.post("/ask", response_model=AskResponse)
 async def ask(body: AskRequest, request: Request):
+    QUESTION_LENGTH.observe(len(body.question))
     # v2 có bước retrieval (RAG) → chính xác hơn nhưng prompt dài hơn → tốn token hơn
     context = await mock_llm.search_knowledge_base(body.question) if AGENT_VERSION == "v2" else None
 

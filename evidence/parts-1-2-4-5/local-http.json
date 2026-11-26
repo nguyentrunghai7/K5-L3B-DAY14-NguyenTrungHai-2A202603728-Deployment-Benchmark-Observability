@@ -1,0 +1,684 @@
+{
+  "python": "3.14.4 (main, Aug 20 2026, 10:41:58) [GCC 15.2.0]",
+  "os_name": "posix",
+  "run_utc": "2026-11-26T09:49:35Z",
+  "part1_develop": {
+    "status": 200,
+    "headers": {
+      "date": "Thu, 26 Nov 2026 09:49:36 GMT",
+      "server": "uvicorn",
+      "content-length": "126",
+      "content-type": "application/json",
+      "connection": "close"
+    },
+    "body": {
+      "answer": "Đây là câu trả lời từ AI agent (mock). Trong production, đây sẽ là response từ OpenAI/Anthropic."
+    }
+  },
+  "part1_develop_health": {
+    "status": 404,
+    "headers": {
+      "date": "Thu, 26 Nov 2026 09:49:36 GMT",
+      "server": "uvicorn",
+      "content-length": "22",
+      "content-type": "application/json",
+      "connection": "close"
+    },
+    "body": {
+      "detail": "Not Found"
+    }
+  },
+  "part1_production": {
+    "/health": {
+      "status": 200,
+      "headers": {
+        "date": "Thu, 26 Nov 2026 09:49:37 GMT",
+        "server": "uvicorn",
+        "content-length": "129",
+        "content-type": "application/json",
+        "connection": "close"
+      },
+      "body": {
+        "status": "ok",
+        "uptime_seconds": 0.2,
+        "version": "1.0.0",
+        "environment": "development",
+        "timestamp": "2026-11-26T09:49:37.687911+00:00"
+      }
+    },
+    "/ready": {
+      "status": 200,
+      "headers": {
+        "date": "Thu, 26 Nov 2026 09:49:37 GMT",
+        "server": "uvicorn",
+        "content-length": "14",
+        "content-type": "application/json",
+        "connection": "close"
+      },
+      "body": {
+        "ready": true
+      }
+    },
+    "/ask": {
+      "status": 200,
+      "headers": {
+        "date": "Thu, 26 Nov 2026 09:49:37 GMT",
+        "server": "uvicorn",
+        "content-length": "144",
+        "content-type": "application/json",
+        "connection": "close"
+      },
+      "body": {
+        "question": "Hello",
+        "answer": "Tôi là AI agent được deploy lên cloud. Câu hỏi của bạn đã được nhận.",
+        "model": "gpt-4o-mini"
+      }
+    }
+  },
+  "part4_api_key": {
+    "missing": {
+      "status": 401,
+      "headers": {
+        "date": "Thu, 26 Nov 2026 09:49:38 GMT",
+        "server": "uvicorn",
+        "content-length": "67",
+        "content-type": "application/json",
+        "connection": "close"
+      },
+      "body": {
+        "detail": "Missing API key. Include header: X-API-Key: <your-key>"
+      }
+    },
+    "wrong": {
+      "status": 403,
+      "headers": {
+        "date": "Thu, 26 Nov 2026 09:49:38 GMT",
+        "server": "uvicorn",
+        "content-length": "29",
+        "content-type": "application/json",
+        "connection": "close"
+      },
+      "body": {
+        "detail": "Invalid API key."
+      }
+    },
+    "valid": {
+      "status": 200,
+      "headers": {
+        "date": "Thu, 26 Nov 2026 09:49:38 GMT",
+        "server": "uvicorn",
+        "content-length": "145",
+        "content-type": "application/json",
+        "connection": "close"
+      },
+      "body": {
+        "question": "Hello",
+        "answer": "Đây là câu trả lời từ AI agent (mock). Trong production, đây sẽ là response từ OpenAI/Anthropic."
+      }
+    }
+  },
+  "part4_login": {
+    "status": 200,
+    "token_type": "bearer",
+    "access_token": "[REDACTED]"
+  },
+  "part4_jwt_missing": {
+    "status": 401,
+    "headers": {
+      "date": "Thu, 26 Nov 2026 09:49:40 GMT",
+      "server": "uvicorn",
+      "www-authenticate": "Bearer",
+      "content-length": "76",
+      "content-type": "application/json",
+      "x-content-type-options": "nosniff",
+      "x-frame-options": "DENY",
+      "x-xss-protection": "1; mode=block",
+      "referrer-policy": "strict-origin-when-cross-origin",
+      "connection": "close"
+    },
+    "body": {
+      "detail": "Authentication required. Include: Authorization: Bearer <token>"
+    }
+  },
+  "part4_rate_limit": [
+    {
+      "status": 200,
+      "headers": {
+        "date": "Thu, 26 Nov 2026 09:49:40 GMT",
+        "server": "uvicorn",
+        "content-length": "210",
+        "content-type": "application/json",
+        "x-content-type-options": "nosniff",
+        "x-frame-options": "DENY",
+        "x-xss-protection": "1; mode=block",
+        "referrer-policy": "strict-origin-when-cross-origin",
+        "connection": "close"
+      },
+      "body": {
+        "question": "Test 1",
+        "answer": "Đây là câu trả lời từ AI agent (mock). Trong production, đây sẽ là response từ OpenAI/Anthropic.",
+        "usage": {
+          "requests_remaining": 9,
+          "budget_remaining_usd": 2.1e-05
+        }
+      }
+    },
+    {
+      "status": 200,
+      "headers": {
+        "date": "Thu, 26 Nov 2026 09:49:40 GMT",
+        "server": "uvicorn",
+        "content-length": "210",
+        "content-type": "application/json",
+        "x-content-type-options": "nosniff",
+        "x-frame-options": "DENY",
+        "x-xss-protection": "1; mode=block",
+        "referrer-policy": "strict-origin-when-cross-origin",
+        "connection": "close"
+      },
+      "body": {
+        "question": "Test 2",
+        "answer": "Đây là câu trả lời từ AI agent (mock). Trong production, đây sẽ là response từ OpenAI/Anthropic.",
+        "usage": {
+          "requests_remaining": 8,
+          "budget_remaining_usd": 4.2e-05
+        }
+      }
+    },
+    {
+      "status": 200,
+      "headers": {
+        "date": "Thu, 26 Nov 2026 09:49:40 GMT",
+        "server": "uvicorn",
+        "content-length": "210",
+        "content-type": "application/json",
+        "x-content-type-options": "nosniff",
+        "x-frame-options": "DENY",
+        "x-xss-protection": "1; mode=block",
+        "referrer-policy": "strict-origin-when-cross-origin",
+        "connection": "close"
+      },
+      "body": {
+        "question": "Test 3",
+        "answer": "Đây là câu trả lời từ AI agent (mock). Trong production, đây sẽ là response từ OpenAI/Anthropic.",
+        "usage": {
+          "requests_remaining": 7,
+          "budget_remaining_usd": 6.3e-05
+        }
+      }
+    },
+    {
+      "status": 200,
+      "headers": {
+        "date": "Thu, 26 Nov 2026 09:49:40 GMT",
+        "server": "uvicorn",
+        "content-length": "187",
+        "content-type": "application/json",
+        "x-content-type-options": "nosniff",
+        "x-frame-options": "DENY",
+        "x-xss-protection": "1; mode=block",
+        "referrer-policy": "strict-origin-when-cross-origin",
+        "connection": "close"
+      },
+      "body": {
+        "question": "Test 4",
+        "answer": "Tôi là AI agent được deploy lên cloud. Câu hỏi của bạn đã được nhận.",
+        "usage": {
+          "requests_remaining": 6,
+          "budget_remaining_usd": 8.2e-05
+        }
+      }
+    },
+    {
+      "status": 200,
+      "headers": {
+        "date": "Thu, 26 Nov 2026 09:49:40 GMT",
+        "server": "uvicorn",
+        "content-length": "211",
+        "content-type": "application/json",
+        "x-content-type-options": "nosniff",
+        "x-frame-options": "DENY",
+        "x-xss-protection": "1; mode=block",
+        "referrer-policy": "strict-origin-when-cross-origin",
+        "connection": "close"
+      },
+      "body": {
+        "question": "Test 5",
+        "answer": "Đây là câu trả lời từ AI agent (mock). Trong production, đây sẽ là response từ OpenAI/Anthropic.",
+        "usage": {
+          "requests_remaining": 5,
+          "budget_remaining_usd": 0.000103
+        }
+      }
+    },
+    {
+      "status": 200,
+      "headers": {
+        "date": "Thu, 26 Nov 2026 09:49:40 GMT",
+        "server": "uvicorn",
+        "content-length": "211",
+        "content-type": "application/json",
+        "x-content-type-options": "nosniff",
+        "x-frame-options": "DENY",
+        "x-xss-protection": "1; mode=block",
+        "referrer-policy": "strict-origin-when-cross-origin",
+        "connection": "close"
+      },
+      "body": {
+        "question": "Test 6",
+        "answer": "Đây là câu trả lời từ AI agent (mock). Trong production, đây sẽ là response từ OpenAI/Anthropic.",
+        "usage": {
+          "requests_remaining": 4,
+          "budget_remaining_usd": 0.000124
+        }
+      }
+    },
+    {
+      "status": 200,
+      "headers": {
+        "date": "Thu, 26 Nov 2026 09:49:40 GMT",
+        "server": "uvicorn",
+        "content-length": "211",
+        "content-type": "application/json",
+        "x-content-type-options": "nosniff",
+        "x-frame-options": "DENY",
+        "x-xss-protection": "1; mode=block",
+        "referrer-policy": "strict-origin-when-cross-origin",
+        "connection": "close"
+      },
+      "body": {
+        "question": "Test 7",
+        "answer": "Đây là câu trả lời từ AI agent (mock). Trong production, đây sẽ là response từ OpenAI/Anthropic.",
+        "usage": {
+          "requests_remaining": 3,
+          "budget_remaining_usd": 0.000145
+        }
+      }
+    },
+    {
+      "status": 200,
+      "headers": {
+        "date": "Thu, 26 Nov 2026 09:49:40 GMT",
+        "server": "uvicorn",
+        "content-length": "188",
+        "content-type": "application/json",
+        "x-content-type-options": "nosniff",
+        "x-frame-options": "DENY",
+        "x-xss-protection": "1; mode=block",
+        "referrer-policy": "strict-origin-when-cross-origin",
+        "connection": "close"
+      },
+      "body": {
+        "question": "Test 8",
+        "answer": "Tôi là AI agent được deploy lên cloud. Câu hỏi của bạn đã được nhận.",
+        "usage": {
+          "requests_remaining": 2,
+          "budget_remaining_usd": 0.000163
+        }
+      }
+    },
+    {
+      "status": 200,
+      "headers": {
+        "date": "Thu, 26 Nov 2026 09:49:40 GMT",
+        "server": "uvicorn",
+        "content-length": "211",
+        "content-type": "application/json",
+        "x-content-type-options": "nosniff",
+        "x-frame-options": "DENY",
+        "x-xss-protection": "1; mode=block",
+        "referrer-policy": "strict-origin-when-cross-origin",
+        "connection": "close"
+      },
+      "body": {
+        "question": "Test 9",
+        "answer": "Đây là câu trả lời từ AI agent (mock). Trong production, đây sẽ là response từ OpenAI/Anthropic.",
+        "usage": {
+          "requests_remaining": 1,
+          "budget_remaining_usd": 0.000184
+        }
+      }
+    },
+    {
+      "status": 200,
+      "headers": {
+        "date": "Thu, 26 Nov 2026 09:49:40 GMT",
+        "server": "uvicorn",
+        "content-length": "189",
+        "content-type": "application/json",
+        "x-content-type-options": "nosniff",
+        "x-frame-options": "DENY",
+        "x-xss-protection": "1; mode=block",
+        "referrer-policy": "strict-origin-when-cross-origin",
+        "connection": "close"
+      },
+      "body": {
+        "question": "Test 10",
+        "answer": "Tôi là AI agent được deploy lên cloud. Câu hỏi của bạn đã được nhận.",
+        "usage": {
+          "requests_remaining": 0,
+          "budget_remaining_usd": 0.000203
+        }
+      }
+    },
+    {
+      "status": 429,
+      "headers": {
+        "date": "Thu, 26 Nov 2026 09:49:41 GMT",
+        "server": "uvicorn",
+        "x-ratelimit-limit": "10",
+        "x-ratelimit-remaining": "0",
+        "x-ratelimit-reset": "1795686641",
+        "retry-after": "59",
+        "content-length": "98",
+        "content-type": "application/json",
+        "x-content-type-options": "nosniff",
+        "x-frame-options": "DENY",
+        "x-xss-protection": "1; mode=block",
+        "referrer-policy": "strict-origin-when-cross-origin",
+        "connection": "close"
+      },
+      "body": {
+        "detail": {
+          "error": "Rate limit exceeded",
+          "limit": 10,
+          "window_seconds": 60,
+          "retry_after_seconds": 59
+        }
+      }
+    },
+    {
+      "status": 429,
+      "headers": {
+        "date": "Thu, 26 Nov 2026 09:49:41 GMT",
+        "server": "uvicorn",
+        "x-ratelimit-limit": "10",
+        "x-ratelimit-remaining": "0",
+        "x-ratelimit-reset": "1795686641",
+        "retry-after": "59",
+        "content-length": "98",
+        "content-type": "application/json",
+        "x-content-type-options": "nosniff",
+        "x-frame-options": "DENY",
+        "x-xss-protection": "1; mode=block",
+        "referrer-policy": "strict-origin-when-cross-origin",
+        "connection": "close"
+      },
+      "body": {
+        "detail": {
+          "error": "Rate limit exceeded",
+          "limit": 10,
+          "window_seconds": 60,
+          "retry_after_seconds": 59
+        }
+      }
+    },
+    {
+      "status": 429,
+      "headers": {
+        "date": "Thu, 26 Nov 2026 09:49:41 GMT",
+        "server": "uvicorn",
+        "x-ratelimit-limit": "10",
+        "x-ratelimit-remaining": "0",
+        "x-ratelimit-reset": "1795686641",
+        "retry-after": "59",
+        "content-length": "98",
+        "content-type": "application/json",
+        "x-content-type-options": "nosniff",
+        "x-frame-options": "DENY",
+        "x-xss-protection": "1; mode=block",
+        "referrer-policy": "strict-origin-when-cross-origin",
+        "connection": "close"
+      },
+      "body": {
+        "detail": {
+          "error": "Rate limit exceeded",
+          "limit": 10,
+          "window_seconds": 60,
+          "retry_after_seconds": 59
+        }
+      }
+    },
+    {
+      "status": 429,
+      "headers": {
+        "date": "Thu, 26 Nov 2026 09:49:41 GMT",
+        "server": "uvicorn",
+        "x-ratelimit-limit": "10",
+        "x-ratelimit-remaining": "0",
+        "x-ratelimit-reset": "1795686641",
+        "retry-after": "59",
+        "content-length": "98",
+        "content-type": "application/json",
+        "x-content-type-options": "nosniff",
+        "x-frame-options": "DENY",
+        "x-xss-protection": "1; mode=block",
+        "referrer-policy": "strict-origin-when-cross-origin",
+        "connection": "close"
+      },
+      "body": {
+        "detail": {
+          "error": "Rate limit exceeded",
+          "limit": 10,
+          "window_seconds": 60,
+          "retry_after_seconds": 59
+        }
+      }
+    },
+    {
+      "status": 429,
+      "headers": {
+        "date": "Thu, 26 Nov 2026 09:49:41 GMT",
+        "server": "uvicorn",
+        "x-ratelimit-limit": "10",
+        "x-ratelimit-remaining": "0",
+        "x-ratelimit-reset": "1795686641",
+        "retry-after": "59",
+        "content-length": "98",
+        "content-type": "application/json",
+        "x-content-type-options": "nosniff",
+        "x-frame-options": "DENY",
+        "x-xss-protection": "1; mode=block",
+        "referrer-policy": "strict-origin-when-cross-origin",
+        "connection": "close"
+      },
+      "body": {
+        "detail": {
+          "error": "Rate limit exceeded",
+          "limit": 10,
+          "window_seconds": 60,
+          "retry_after_seconds": 59
+        }
+      }
+    },
+    {
+      "status": 429,
+      "headers": {
+        "date": "Thu, 26 Nov 2026 09:49:41 GMT",
+        "server": "uvicorn",
+        "x-ratelimit-limit": "10",
+        "x-ratelimit-remaining": "0",
+        "x-ratelimit-reset": "1795686641",
+        "retry-after": "59",
+        "content-length": "98",
+        "content-type": "application/json",
+        "x-content-type-options": "nosniff",
+        "x-frame-options": "DENY",
+        "x-xss-protection": "1; mode=block",
+        "referrer-policy": "strict-origin-when-cross-origin",
+        "connection": "close"
+      },
+      "body": {
+        "detail": {
+          "error": "Rate limit exceeded",
+          "limit": 10,
+          "window_seconds": 60,
+          "retry_after_seconds": 59
+        }
+      }
+    },
+    {
+      "status": 429,
+      "headers": {
+        "date": "Thu, 26 Nov 2026 09:49:41 GMT",
+        "server": "uvicorn",
+        "x-ratelimit-limit": "10",
+        "x-ratelimit-remaining": "0",
+        "x-ratelimit-reset": "1795686641",
+        "retry-after": "59",
+        "content-length": "98",
+        "content-type": "application/json",
+        "x-content-type-options": "nosniff",
+        "x-frame-options": "DENY",
+        "x-xss-protection": "1; mode=block",
+        "referrer-policy": "strict-origin-when-cross-origin",
+        "connection": "close"
+      },
+      "body": {
+        "detail": {
+          "error": "Rate limit exceeded",
+          "limit": 10,
+          "window_seconds": 60,
+          "retry_after_seconds": 59
+        }
+      }
+    },
+    {
+      "status": 429,
+      "headers": {
+        "date": "Thu, 26 Nov 2026 09:49:41 GMT",
+        "server": "uvicorn",
+        "x-ratelimit-limit": "10",
+        "x-ratelimit-remaining": "0",
+        "x-ratelimit-reset": "1795686641",
+        "retry-after": "59",
+        "content-length": "98",
+        "content-type": "application/json",
+        "x-content-type-options": "nosniff",
+        "x-frame-options": "DENY",
+        "x-xss-protection": "1; mode=block",
+        "referrer-policy": "strict-origin-when-cross-origin",
+        "connection": "close"
+      },
+      "body": {
+        "detail": {
+          "error": "Rate limit exceeded",
+          "limit": 10,
+          "window_seconds": 60,
+          "retry_after_seconds": 59
+        }
+      }
+    },
+    {
+      "status": 429,
+      "headers": {
+        "date": "Thu, 26 Nov 2026 09:49:41 GMT",
+        "server": "uvicorn",
+        "x-ratelimit-limit": "10",
+        "x-ratelimit-remaining": "0",
+        "x-ratelimit-reset": "1795686641",
+        "retry-after": "59",
+        "content-length": "98",
+        "content-type": "application/json",
+        "x-content-type-options": "nosniff",
+        "x-frame-options": "DENY",
+        "x-xss-protection": "1; mode=block",
+        "referrer-policy": "strict-origin-when-cross-origin",
+        "connection": "close"
+      },
+      "body": {
+        "detail": {
+          "error": "Rate limit exceeded",
+          "limit": 10,
+          "window_seconds": 60,
+          "retry_after_seconds": 59
+        }
+      }
+    },
+    {
+      "status": 429,
+      "headers": {
+        "date": "Thu, 26 Nov 2026 09:49:41 GMT",
+        "server": "uvicorn",
+        "x-ratelimit-limit": "10",
+        "x-ratelimit-remaining": "0",
+        "x-ratelimit-reset": "1795686641",
+        "retry-after": "59",
+        "content-length": "98",
+        "content-type": "application/json",
+        "x-content-type-options": "nosniff",
+        "x-frame-options": "DENY",
+        "x-xss-protection": "1; mode=block",
+        "referrer-policy": "strict-origin-when-cross-origin",
+        "connection": "close"
+      },
+      "body": {
+        "detail": {
+          "error": "Rate limit exceeded",
+          "limit": 10,
+          "window_seconds": 60,
+          "retry_after_seconds": 59
+        }
+      }
+    }
+  ],
+  "part4_cost_guard": {
+    "cost_for_1000_input_1000_output_usd": 0.00075,
+    "user_budget": 402,
+    "global_budget": 503
+  },
+  "part5_health": {
+    "status": 200,
+    "headers": {
+      "date": "Thu, 26 Nov 2026 09:49:42 GMT",
+      "server": "uvicorn",
+      "content-length": "195",
+      "content-type": "application/json",
+      "connection": "close"
+    },
+    "body": {
+      "status": "ok",
+      "uptime_seconds": 0.3,
+      "version": "1.0.0",
+      "environment": "development",
+      "timestamp": "2026-11-26T09:49:42.928986+00:00",
+      "checks": {
+        "memory": {
+          "status": "ok",
+          "note": "psutil not installed"
+        }
+      }
+    }
+  },
+  "part5_ready": {
+    "status": 200,
+    "headers": {
+      "date": "Thu, 26 Nov 2026 09:49:42 GMT",
+      "server": "uvicorn",
+      "content-length": "37",
+      "content-type": "application/json",
+      "connection": "close"
+    },
+    "body": {
+      "ready": true,
+      "in_flight_requests": 1
+    }
+  },
+  "part5_shutdown_request": {
+    "status": 200,
+    "headers": {
+      "date": "Thu, 26 Nov 2026 09:49:42 GMT",
+      "server": "uvicorn",
+      "content-length": "126",
+      "content-type": "application/json",
+      "connection": "close"
+    },
+    "body": {
+      "answer": "Đây là câu trả lời từ AI agent (mock). Trong production, đây sẽ là response từ OpenAI/Anthropic."
+    }
+  },
+  "part5_shutdown": {
+    "request_pending_at_sigterm": true,
+    "exit_code": 0
+  }
+}

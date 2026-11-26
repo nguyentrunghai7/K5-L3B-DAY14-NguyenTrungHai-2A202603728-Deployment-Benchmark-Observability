@@ -1,0 +1,97 @@
+{
+  "avg_ms": {
+    "status": "success",
+    "data": {
+      "resultType": "vector",
+      "result": [
+        {
+          "metric": {},
+          "value": [
+            1795688052.87,
+            "590.6242066446072"
+          ]
+        }
+      ]
+    }
+  },
+  "p95_ms": {
+    "status": "success",
+    "data": {
+      "resultType": "vector",
+      "result": [
+        {
+          "metric": {},
+          "value": [
+            1795688052.873,
+            "1898"
+          ]
+        }
+      ]
+    }
+  },
+  "rps_by_instance": {
+    "status": "success",
+    "data": {
+      "resultType": "vector",
+      "result": [
+        {
+          "metric": {
+            "instance": "172.18.0.3:8000"
+          },
+          "value": [
+            1795688052.876,
+            "5.072727272727272"
+          ]
+        },
+        {
+          "metric": {
+            "instance": "172.18.0.8:8000"
+          },
+          "value": [
+            1795688052.876,
+            "4.836363636363636"
+          ]
+        },
+        {
+          "metric": {
+            "instance": "172.18.0.9:8000"
+          },
+          "value": [
+            1795688052.876,
+            "4.927272727272727"
+          ]
+        }
+      ]
+    }
+  },
+  "input_tokens_s": {
+    "status": "success",
+    "data": {
+      "resultType": "vector",
+      "result": [
+        {
+          "metric": {},
+          "value": [
+            1795688052.878,
+            "891.290909090909"
+          ]
+        }
+      ]
+    }
+  },
+  "output_tokens_s": {
+    "status": "success",
+    "data": {
+      "resultType": "vector",
+      "result": [
+        {
+          "metric": {},
+          "value": [
+            1795688052.881,
+            "462.30909090909086"
+          ]
+        }
+      ]
+    }
+  }
+}

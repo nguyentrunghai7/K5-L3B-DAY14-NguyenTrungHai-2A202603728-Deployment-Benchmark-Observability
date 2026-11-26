@@ -1,0 +1,17 @@
+
+════════════════════════════════════════════════════════
+  LOAD TEST REPORT — http://localhost:8002
+════════════════════════════════════════════════════════
+  Requests     : 300  (concurrency=50)
+  Duration     : 3.29 s
+  Throughput   : 91.11 req/s
+  Error rate   : 0.67%   {'503': 2, '200': 298}
+  Total cost   : $0.010029
+  Latency (ms) : min=179.7  avg=330.4  max=1847.1
+                 p50=288.2  p90=347.9  p95=377.6  p99=1764.3
+────────────────────────────────────────────────────────
+  SLO p95 ≤ 500ms        : ✅ PASS
+  SLO error rate ≤ 2.0%  : ✅ PASS
+════════════════════════════════════════════════════════
+
+💾 Đã lưu report: /mnt/d/AITC/AFT_LAB/LAB14/reports/load_v2_c50.json
